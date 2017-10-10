@@ -6,7 +6,7 @@ The following items are contained in a SQUID set:
 - USB charger cable
 - MicroSD Card (installed in the SQUID)
 - small tweezers to fiddle with the MicroSD Card
-- MicroSD Card reader
+- MicroSD Card reader to get your data onto your computer
 - grey plastic flip-top transport container
 
 ## Board Revisions
