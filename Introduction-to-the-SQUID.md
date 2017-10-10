@@ -1,4 +1,4 @@
-# Packing List
+## Packing List
 The following items are contained in a SQUID set:
 
 - SQUID
@@ -7,5 +7,15 @@ The following items are contained in a SQUID set:
 - small tweezers to fiddle with the MicroSD Card
 - MicroSD Card reader
 - grey plastic flip-top transport container
+
+## Board Revisions and Known Issues
+Serial numbers 17-001 through 17-005 are assembled with the following board revisions:
+- APMiniMax V2
+- CarrierBoard V5
+- PH/ORP Board V4
+- EC Board V1.2
+- Light/Buzzer Board V3
+
+
 
 
