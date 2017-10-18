@@ -17,3 +17,5 @@ The electrical conductivity sensor is connected the system through an I2C bus. I
 [![SQUID No SDCard Signal](https://img.youtube.com/vi/G70iaYVKBXw/0.jpg)](https://www.youtube.com/watch?v=G70iaYVKBXw)
 
 (Click on image to watch)
+
+If none of these signals show up, then the SQUID start recording data.
