@@ -8,9 +8,12 @@ Then we check the battery voltage. If the battery voltage is less that about 3.4
 Currently we are simply checking if the card can be read or not. If the not the following red blinking signal is displayed.
 
 [![SQUID No SDCard Signal](https://img.youtube.com/vi/aCjwDUhUg7c/0.jpg)](https://www.youtube.com/watch?v=aCjwDUhUg7c)
+
 (Click on image to watch)
 
 ## EC Sensor Status
 The electrical conductivity sensor is connected the system through an I2C bus. If the connector to the EC board (the solitary board on the other side of the battery) is not seated correctly the EC board my not responde properly and the following error signal is displayed.
 
 [![SQUID No SDCard Signal](https://img.youtube.com/vi/G70iaYVKBXw/0.jpg)](https://www.youtube.com/watch?v=G70iaYVKBXw)
+
+(Click on image to watch)
