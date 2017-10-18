@@ -20,6 +20,8 @@ To open and close the SQUID, turn it on its head such that the sensors point up.
 ### Turning it on and off
 On the left side of the board stack you will find a small switch that says "on". Just flip it.
 
+![OnSwitch](https://github.com/eawag-squid/SQUID/blob/master/img/OnSwitch.JPG)
+
 ### Getting your data
 The MicroSD Card is located at the back of the smallest board of the board stack. That small board is the processor board and the data stored on the back of it. Turn off the SQUID before you try yank out the MicroSD card. Access the card is not ideal, so you may want to use the provided tweezers. The card is of the type "push-push". So push it in, and it pops out half way for you to grab it. Gently pull it out of the card holder.
 
