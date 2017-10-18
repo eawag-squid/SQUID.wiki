@@ -11,4 +11,4 @@ Currently we are simply checking if the card can be read or not. If the not the 
 (http://youtu.be/aCjwDUhUg7c "Video Title")
 
 
-
+[![Alt text](https://img.youtube.com/vi/aCjwDUhUg7c/0.jpg)](https://www.youtube.com/watch?v=aCjwDUhUg7c)
