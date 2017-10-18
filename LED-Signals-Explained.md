@@ -8,6 +8,6 @@ Then we check the battery voltage. If the battery voltage is less that about 3.4
 Currently we are simply checking if the card can be read or not. If the not the following red blinking signal is displayed.
 
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/aCjwDUhUg7c/0.jpg)]
-(http://www.youtube.com/watch?v=aCjwDUhUg7c"Video Title")
+(http://www.youtube.com/watch?v=aCjwDUhUg7c "Video Title")
 
 
