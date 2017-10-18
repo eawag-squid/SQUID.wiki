@@ -7,8 +7,8 @@ Then we check the battery voltage. If the battery voltage is less that about 3.4
 ## MicroSD Card Status
 Currently we are simply checking if the card can be read or not. If the not the following red blinking signal is displayed.
 
-[![IMAGE ALT TEXT](https://img.youtu.be/aCjwDUhUg7c/0.jpg)]
-(https://youtu.be/aCjwDUhUg7c "Video Title")
+[![IMAGE ALT TEXT](http://img.youtu.be/aCjwDUhUg7c/0.jpg)]
+(http://youtu.be/aCjwDUhUg7c "Video Title")
 
-https://youtu.be/aCjwDUhUg7c
+
 
