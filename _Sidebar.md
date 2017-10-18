@@ -6,4 +6,6 @@
 
     1.2 [Basic Operation](https://github.com/eawag-squid/SQUID/wiki/Introduction-to-the-SQUID#basic-operation-of-the-squid)
 
+    1.3 [LED Signals Explained](https://github.com/eawag-squid/SQUID/wiki/LED-Signals-Explained)
+
 2. [Sensors](https://github.com/eawag-squid/SQUID/wiki/Sensors)
