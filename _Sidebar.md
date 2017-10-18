@@ -8,4 +8,6 @@
 
     1.3 [LED Signals Explained](https://github.com/eawag-squid/SQUID/wiki/LED-Signals-Explained)
 
+    1.4 [Measurment Cycle](https://github.com/eawag-squid/SQUID/wiki/Measurement-Cycle)
+
 2. [Sensors](https://github.com/eawag-squid/SQUID/wiki/Sensors)
