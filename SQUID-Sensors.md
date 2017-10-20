@@ -6,7 +6,7 @@ Turn on the SQUID and make sure it starts measuring - see [Basic Operation](http
 
 Notice: using ice water for a 0°C reference is not going to work. I cannot guarantee that the sensor will record anything at that temperature. 2°C is probably as low as you may get some signal. Also, too hot it also not good. While nothing will get damaged if you boil the living daylights out of the SQUID (side note: tests confirmed the SQUID does become edible even after prolonged cooking), the temperature signal saturates/reaches the maximum value at around 65°C. So calibration points of about 10°C for the low side and 50°C for the high side are recommended.
 
-Turn off the SQUID and get the data off the MicroSD card. Import the data into an excel and calculate your thermometer model.
+Turn off the SQUID and get the data off the MicroSD card. Import the data into your favorite data processing tool (Excel, R, Matlab, Octave...) and calculate your thermometer model.
 
 ## pH Sensor
 The [pH Electrode](https://hannainst.com/hi73127.html) is from Hanna Instruments. Leave the yellow cap on when not using the SQUID. Inside the yellow cap is a small piece of foam, soak it in 3 mol/l KCl solution before putting it on. Never store the probe in water, never store the probe dry.
