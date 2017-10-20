@@ -10,6 +10,6 @@
 
     1.4 [Measurement Cycle](https://github.com/eawag-squid/SQUID/wiki/Measurement-Cycle)
 
-2. [SQUID Sensors](https://github.com/eawag-squid/SQUID/wiki/SQUID-Sensors)
+2. [SQUID Sensors and Calibrations](https://github.com/eawag-squid/SQUID/wiki/SQUID-Sensors-and-Calibrations)
 
     2.1 [Temperature Sensor ](https://github.com/eawag-squid/SQUID/wiki/SQUID-Sensors#temperature-sensor)
