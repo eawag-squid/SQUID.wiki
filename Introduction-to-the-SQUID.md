@@ -29,6 +29,10 @@ Insert  the MicroSD card into the provided SD-Card reader and insert it into a U
 
 When you are done with the card, gently put it back into the card holder and push all the way until you hear the click.
 
+## Charging the Battery
+Opposite the "ON" Switch is a plug for a USB-Mini Connector. Use the supplied USB cable and plug the SQUID into any USB outlet. The red LED in the vicinity of the plug lights up, indicating the battery is charging. If the ball is charged fully, the red LED turns of and the green LED lights up, showing that the battery is full. 
+
+Notice: if the battery is largely depleted, charging the ball fully takes about 5 to 6 hours. You can always check the charging level by briefly turning the SQUID on. The LEDs will indicate the charge level. For that to be meaningful, you need to unplug the charging cable. Otherwise, it'll just indicate "full" because of the charging voltage.
 
 
 
