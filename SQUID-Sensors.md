@@ -1,9 +1,10 @@
 ## Temperature Sensor
 The temperature is mesured with a PT1000 connected to a full bridge. The measurement range lies between about 0.5°C to 65°C. This sensor is always on. There is no need for special care or storage procedure.
 
-### Calibration of the temperature probe.
-Turn on the 
-Use a referenc
+### Calibrating the Thermometer
+Turn on the SQUID and make sure it starts measuring - see [Basic Operation](https://github.com/eawag-squid/SQUID/wiki/Introduction-to-the-SQUID#basic-operation-of-the-squid). Put the SQUID into a fluid with a reference thermometer and take a few measurements. For example: get some tap water, which is probably around 12 to 14°C. Recall: 1 measurement takes 10s. Change the temperature to about 50°C by adding some hot water and repeat. Take down the temperature readings of the reference thermometer at both points.
+
+Turn off the SQUID and get the data off the MicroSD card. Import the data into an excel and calculate your thermometer model.
 
 ## pH Sensor
 The [pH Electrode](https://hannainst.com/hi73127.html) is from Hanna Instruments. Leave the yellow cap on when not using the SQUID. Inside the yellow cap is a small piece of foam, soak it in 3 mol/l KCl solution before putting it on. Never store the probe in water, never store the probe dry.
