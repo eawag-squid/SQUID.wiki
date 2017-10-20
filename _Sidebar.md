@@ -10,4 +10,4 @@
 
     1.4 [Measurement Cycle](https://github.com/eawag-squid/SQUID/wiki/Measurement-Cycle)
 
-2. [SQUID Sensors](https://github.com/eawag-squid/SQUID/wiki/Sensors)
+2. [SQUID Sensors](https://github.com/eawag-squid/SQUID/wiki/SQUID-Sensors)
