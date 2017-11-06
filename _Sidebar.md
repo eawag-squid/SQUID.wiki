@@ -6,9 +6,11 @@
 
     1.2 [Basic Operation](https://github.com/eawag-squid/SQUID/wiki/Introduction-to-the-SQUID#basic-operation-of-the-squid)
 
-    1.3 [LED Signals Explained](https://github.com/eawag-squid/SQUID/wiki/LED-Signals-Explained)
+    1.3 [Charging the Battery](https://github.com/eawag-squid/SQUID/wiki/Introduction-to-the-SQUID#charging-the-battery)
 
-    1.4 [Measurement Cycle](https://github.com/eawag-squid/SQUID/wiki/Measurement-Cycle)
+    1.4 [LED Signals Explained](https://github.com/eawag-squid/SQUID/wiki/LED-Signals-Explained)
+
+    1.5 [Measurement Cycle](https://github.com/eawag-squid/SQUID/wiki/Measurement-Cycle)
 
 2. [SQUID Sensors and Calibrations](https://github.com/eawag-squid/SQUID/wiki/SQUID-Sensors-and-Calibrations)
 
