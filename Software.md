@@ -3,7 +3,7 @@ SQUIDs leaving Eawag are setup such that upon start, the booting software looks 
 If FIRMWARE.BIN is found on the SD card it reads it and saves it to its program memory. So now if you remove FIRMWARE.BIN it will still execute the last FIRMWARE.BIN it found and saved on its internal memory.
 
 ## Updating the Software
-To update the software, download the latest version here: [MainPrograms](https://github.com/eawag-squid/SQUID/tree/master/software/mainprograms). The software versions are simply numbered in increments. No fancy software numbering scheme here. Then proceed as follows:
+To update the software, download the latest version here: [MainPrograms](https://github.com/eawag-squid/SQUID/tree/master/software/mainprograms). The software versions are simply numbered in increments. No fancy software numbering scheme here. Then proceed as follows (capital letters do matter):
 
 1. Remove FIRMWARE.BIN from the SD Card of your SQUID.
 2. Copy the new firmware, for example FIRMWARE_SQUID_V2.BIN, to the SD card.
@@ -13,7 +13,7 @@ To update the software, download the latest version here: [MainPrograms](https:/
 
 **If you want to use software SQUID V2 or higher, you must [Set the Serial Number](https://github.com/eawag-squid/SQUID/wiki/Software#setting-the-serial-number) first. I cannot guarantee it will work if you do not set it.**
 
-Note: If you use SQUID V2 or higher you may use RTC.CFG to set the [Date and Time](https://github.com/eawag-squid/SQUID/wiki/Software#setting-date-and-time) and SENS.CFG to set your onboard calibrations. See details here 
+Note: If you use SQUID V2 or higher you may use RTC.CFG to set the [Date and Time](https://github.com/eawag-squid/SQUID/wiki/Software#setting-date-and-time) and SENS.CFG to set your onboard calibrations.  
 
 
 ## Setting the Serial Number
@@ -29,7 +29,7 @@ To set your serial number proceed as follows: (capital letters do matter!)
 4. Start the SQUID
 5. If successful, the SQUID acknowledges it by issuing two short beeps and the shining of all LEDs green.
 6. Remove that FIRMWARE.BIN from the SD card.
-7. Put FIRMWARE.BIN.BACKUP back on the SD card and change its name to FIRMWARE.BIN
+7. Put FIRMWARE.BIN.BACKUP back on the SD card and change its name to FIRMWARE.BIN. Alternatively, proceed to [Updating the Software](https://github.com/eawag-squid/SQUID/wiki/Software#updating-the-software)
 8. Start the SQUID, it should start executing the previous software
 
 ## Setting Date and Time
