@@ -2,10 +2,22 @@ SQUIDs leaving here are setup such that upon start, the booting software looks f
 
 If FIRMWARE.BIN is found on the SD card it reads it and saves it to its program memory. So now if you remove FIRMWARE.BIN it will still execute the last FIRMWARE.BIN it found and saved on its internal memory.
 
+## Updating the Software
+To update the software, download the latest version here: [MainPrograms](https://github.com/eawag-squid/SQUID/tree/master/software/mainprograms). The software versions are simply numbered in increments. No fancy software numbering scheme here. Then proceed as follows:
+
+1. Remove FIRMWARE.BIN from the SD Card of your SQUID.
+2. Copy the new firmware, for example FIRMWARE_SQUID_V2.BIN, to the SD card.
+3. Change the filename to FIRMWARE.BIN
+4. Put the SD card back into the SQUID
+5. Start the SQUID
+
+**If you want to use software SQUID V2 or higher, you must set the serial number first. I cannot guarantee it will work if you do not set it.**
+
+
 ## Setting the Serial Number
 SQUIDs labelled with serial numbers 17-001 through 17-006 do not have the serial number set on the internal permanent memory. I only figured out how to do that after they already shipped. However, the respective FIRMWARE.BIN to do that can be downloaded here: [SerialNumbers](https://github.com/eawag-squid/SQUID/tree/master/software/serialnumber).
 
-**If you want to use the software "SQUID V2", you must set the serial number first. I cannot guarantee it will work if you do not set it.**
+**If you want to use the software SQUID V2 or higher, you must set the serial number first. I cannot guarantee it will work if you do not set it.**
 
 To set your serial number proceed as follows: (capital letters do matter!)
 1. Change the name of FIRMWARE.BIN on the SD card of your SQUID to FIRMWARE.BIN.BACKUP or something you like
