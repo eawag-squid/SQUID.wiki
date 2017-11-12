@@ -58,8 +58,11 @@ The calibration curves are stored in the file SENS.CFG, of which a default calib
 For each of the four onboard sensors, the file contains the calibrated slope and intercept.
 
 {"aT"  :"0.0615", "bT"  :"-2.6254",
+
  "apH" :"-0.0181",  "bpH" :"15.455",
+
  "aORP":"1.8433",  "bORP":"-1114.29",
+
  "aEC" :"0.1779",  "bEC" :"158.88"}
 
 Again, the file content follows the JSON format (details [here](https://github.com/eawag-squid/SQUID/wiki/Software#setting-date-and-time)).
