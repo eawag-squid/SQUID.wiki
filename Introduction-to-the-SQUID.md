@@ -13,7 +13,7 @@ The following items are contained in a SQUID set:
 ## Basic Operation of the SQUID
 
 ### Opening and Closing the SQUID
-To open and close the SQUID, turn it on its head such that the sensors point up. It's much easier that way because you don't have to fiddle with the o-ring as much. When you screw the SQUID back together, make sure the o-ring is properly seated in the groove.Some SQUID users have reported "flooded" SQUIDs. The cover must be screwed on really tightly, otherwise you may get water inside.
+To open and close the SQUID, turn it on its head such that the sensors point up. It's much easier that way because you don't have to fiddle with the o-ring as much. When you screw the SQUID back together, make sure the o-ring is properly seated in the groove. Some SQUID users have reported "flooded" SQUIDs. The cover must be screwed on really tightly, otherwise you may get water inside.
 
 ![SQUID Open](https://github.com/eawag-squid/SQUID/blob/master/img/SQUIDOpen.JPG)
 
