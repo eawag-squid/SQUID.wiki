@@ -13,6 +13,8 @@ To update the software, download the latest version here: [MainPrograms](https:/
 
 **If you want to use software SQUID V2 or higher, you must set the serial number first. I cannot guarantee it will work if you do not set it.**
 
+Note: If you use SQUID V2 or higher you may use RTC.CFG to set the date and time and SENS.CFG to input your calibrations. See details here 
+
 
 ## Setting the Serial Number
 SQUIDs labelled with serial numbers 17-001 through 17-006 do not have the serial number set on the internal permanent memory. I only figured out how to do that after they already shipped. However, the respective FIRMWARE.BIN to do that can be downloaded here: [SerialNumbers](https://github.com/eawag-squid/SQUID/tree/master/software/serialnumber).
@@ -30,6 +32,7 @@ To set your serial number proceed as follows: (capital letters do matter!)
 7. Put FIRMWARE.BIN.BACKUP back on the SD card and change its name to FIRMWARE.BIN
 8. Start the SQUID, it should start executing the previous software
 
+## Setting Date and Time
 
 
 
