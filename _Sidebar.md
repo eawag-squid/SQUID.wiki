@@ -15,4 +15,4 @@
 2. [SQUID Sensors and Calibrations](https://github.com/eawag-squid/SQUID/wiki/SQUID-Sensors-and-Calibrations)
 
     
-3.  [Updating and Changing the Software](https://github.com/eawag-squid/SQUID/wiki/Updating-or-Changing-the-Software)
+3.  [Software](https://github.com/eawag-squid/SQUID/wiki/Software)
