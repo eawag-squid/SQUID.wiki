@@ -69,3 +69,14 @@ Again, the file content follows the JSON format (details [here](https://github.c
 
 All "aX" parameters are the slopes and the "bX" are the intercepts.
 
+With these values, we calculate the "real" value immediately after recording the raw data.
+
+Example:
+
+The raw value I read from the temperature sensor is, say, 325. To convert that to °C, we simply compute
+
+T = aT*325 + bT
+
+that is,
+
+T = 0.0625*325 + (-2.6254) = 17.7°C
