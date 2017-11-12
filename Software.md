@@ -53,7 +53,7 @@ SQUID version V2 and higher is capable of setting the date and time of the onboa
 ## Setting the Onboard Calibration
 SQUID version V2 and higher is capable of setting the onboard calibration. This means instead of only writing the raw values to the data file, it will also print human readable sensor values for temperature in [°C], pH [pH], ORP [mV], and EC [uS/cm] to the file. At this point, only linear calibration curves of the form Y = aX + b can be set up and temperature compensations for pH, ORP, and EC need to be computed offline.
 
-The calibration curves are stored in the file SENS.CFG, of which a default calibration (sort of...) can be downloaded [here](https://github.com/eawag-squid/SQUID/tree/master/software/sens.cfg). 
+The calibration curves are stored in the file SENS.CFG, of which a default calibration (sort of...) can be downloaded [here](https://github.com/eawag-squid/SQUID/tree/master/software/sens.cfg). This file must be present on the SD card for this to work. If the file is not found or contains an error, the SQUID simply records the raw values. To check if SENS.CFG has been read correctly, simply turn on the SQUID for a few measurements points (even if it is not in water) and look at the generated data file. The new header contains the calibration information.
 
 For each of the four onboard sensors, the file contains the calibrated slope and intercept.
 
