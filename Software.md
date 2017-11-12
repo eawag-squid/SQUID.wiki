@@ -33,7 +33,21 @@ To set your serial number proceed as follows: (capital letters do matter!)
 8. Start the SQUID, it should start executing the previous software
 
 ## Setting Date and Time
+SQUID version V2 and higher is capable of setting the date and time of the onboard realtime clock. To set the RTC, proceed as follows:
 
+1. If you do not already have it on the SD card, download the latest [RTC.CFG](https://github.com/eawag-squid/SQUID/tree/master/software/rtc.cfg) and save it to the SD card of the SQUID
+
+2. Open the RTC.CFG file using a text editor. The text contained in the file is simply:
+
+{"YY":"2017","MM":"11","DD":"8","hh":"14","mm":"0","ss":"0","GO":"0"}
+
+3. Set the desired year (YY), month (MM), day (DD), hour (hh), minute (mm), second (ss). Note, that the text file follows the JSON format. There are seven pairs, each consisting of "TAG":"VALUE". The quotation marks must be absolutely correct, otherwise the reading of the CFG file will fail. Only change the "VALUE" and make sure the quotation marks are ok. Set a time one or two minutes in the future and set the "GO" flag to "1".
+
+4. Insert the SD card into the SQUID
+
+5. **10s before the time specified in the RTC.CFG turn on the SQUID** You may need to experiment a bit to have a really precise time setting. I found that not all SQUIDs take the same amount of time to boot. I do not know why. Using 10s has given pretty consistent results with an RTC that is within +/- one or two seconds of the desired time setting. That should be good enough.
+
+6. The "GO" flag inside the RTC.CFG is reset after one pass. Otherwise it would keep setting the time over again with each start. Simply set the "GO" flag to "1" if you would like to make another change to the RTC.
 
 
 
