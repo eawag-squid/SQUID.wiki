@@ -11,7 +11,7 @@ To update the software, download the latest version here: [MainPrograms](https:/
 4. Put the SD card back into the SQUID
 5. Start the SQUID
 
-**If you want to use software SQUID V2 or higher, you must set the serial number first. I cannot guarantee it will work if you do not set it.**
+**If you want to use software SQUID V2 or higher, you must set the[Set the Serial Number](https://github.com/eawag-squid/SQUID/wiki/Software#setting-the-serial-number) first. I cannot guarantee it will work if you do not set it.**
 
 Note: If you use SQUID V2 or higher you may use RTC.CFG to set the [Date and Time](https://github.com/eawag-squid/SQUID/wiki/Software#setting-date-and-time) and SENS.CFG to set your onboard calibrations. See details here 
 
