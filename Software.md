@@ -41,7 +41,7 @@ SQUID version V2 and higher is capable of setting the date and time of the onboa
 
 {"YY":"2017","MM":"11","DD":"8","hh":"14","mm":"0","ss":"0","GO":"0"}
 
-3. Set the desired year (YY), month (MM), day (DD), hour (hh), minute (mm), second (ss). Note, that the text file follows the JSON format. There are seven pairs, each consisting of "TAG":"VALUE". The quotation marks must be absolutely correct, otherwise the reading of the CFG file will fail. Only change the "VALUE" and make sure the quotation marks are ok. Set a time one or two minutes in the future and set the "GO" flag to "1".
+3. Set the desired year (YY), month (MM), day (DD), hour (hh), minute (mm), second (ss). Note, that the text file follows the JSON format. There are seven pairs, each consisting of "TAG":"VALUE". The quotation marks and commas must be absolutely correct, otherwise the reading of the CFG file will fail. Only change the "VALUE" and make sure the quotation marks are ok. Set a time one or two minutes in the future and set the "GO" flag to "1".
 
 4. Insert the SD card into the SQUID
 
@@ -55,6 +55,13 @@ SQUID version V2 and higher is capable of setting the onboard calibration. This 
 
 The calibration curves are stored in the file SENS.CFG, of which a default calibration (sort of...) can be downloaded [here](https://github.com/eawag-squid/SQUID/tree/master/software/sens.cfg). 
 
-For each of the four onboard sensors, the file contains a slope and intercept number.
+For each of the four onboard sensors, the file contains the calibrated slope and intercept.
+
+{"aT"  :"0.0615", "bT"  :"-2.6254",
+ "apH" :"-0.0181",  "bpH" :"15.455",
+ "aORP":"1.8433",  "bORP":"-1114.29",
+ "aEC" :"0.1779",  "bEC" :"158.88"}
+
+Again, the file content follows the JSON format (details [here](https://github.com/eawag-squid/SQUID/wiki/Software#setting-date-and-time)).
 
 
