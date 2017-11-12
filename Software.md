@@ -50,6 +50,11 @@ SQUID version V2 and higher is capable of setting the date and time of the onboa
 6. The "GO" flag inside the RTC.CFG is reset after one pass. Otherwise it would keep setting the time over again with each start. Simply set the "GO" flag to "1" if you would like to make another change to the RTC.
 
 
+## Setting the Onboard Calibration
+SQUID version V2 and higher is capable of setting the onboard calibration. This means instead of only writing the raw values to the data file, it will also print human readable sensor values for temperature in [°C], pH [pH], ORP [mV], and EC [uS/cm] to the file. At this point, only linear calibration curves can be set up and temperature compensations for pH, ORP, and EC need to be computed offline.
 
+The calibration curves are stored in the file SENS.CFG, of which a default calibration (sort of...) can be downloaded 
+
+For each of the four onboard sensors
 
 
