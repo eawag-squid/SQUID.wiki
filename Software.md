@@ -3,7 +3,7 @@ SQUIDs leaving Eawag are set up such that upon start, the booting software looks
 If FIRMWARE.BIN is found on the SD card it reads it and saves it to its program memory. So now if you remove FIRMWARE.BIN it will still execute the last FIRMWARE.BIN it found and saved on its internal memory.
 
 ## Updating the Software
-To update the software, download the latest version here: [MainPrograms](https://github.com/eawag-squid/SQUID/tree/master/software/mainprograms). The software versions are simply numbered in increments. No fancy software numbering scheme here. Then proceed as follows (capital letters do matter):
+To update the software, download the [Latest Version](https://github.com/eawag-squid/SQUID/tree/master/software/mainprograms). The software versions are simply numbered in increments. No fancy software numbering scheme here. Then proceed as follows (capital letters do matter):
 
 1. Remove FIRMWARE.BIN from the SD Card of your SQUID.
 2. Copy the new firmware, for example FIRMWARE_SQUID_V2.BIN, to the SD card.
