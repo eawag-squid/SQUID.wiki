@@ -16,3 +16,5 @@ Both the ORP and pH probes can be "rejuvenated" by pulling out about 5 mm on the
 ![ORP Before Refresh](https://github.com/eawag-squid/SQUID/blob/master/img/ORP_BeforeRefresh.JPG)
 
 This fabric strip forms a salt bridge serving as a connection to the internal reference electrode. To guarantee the proper function of this connection, the textile strip must be kept moist and clean (free of sticking debris). Using a pair of pointy tweezers *gently* pull on the strip about 5 mm and cut it back if it protrudes. I am writing *gently* because if you don't you will end up verifying - like I did - that the total length of the strip is about 45 mm...
+
+![ORP after refresh](https://github.com/eawag-squid/SQUID/blob/master/img/ORP_AfterRefresh.JPG)
