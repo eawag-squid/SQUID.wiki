@@ -8,11 +8,4 @@ Notice: using ice water for a 0°C reference is not going to work. I cannot guar
 
 Turn off the SQUID and get the data off the MicroSD card. Import the data into your favorite data processing tool (Excel, R, Matlab, Octave...) and calculate your thermometer model.
 
-## pH Sensor
-The [pH Electrode](https://hannainst.com/hi73127.html) is from Hanna Instruments. Leave the yellow cap on when not using the SQUID. Inside the yellow cap is a small piece of foam, soak it in 3 mol/l KCl solution before putting it on. Never store the probe in water, never store the probe dry.
-
-To calibrate
-
-### EC Sensor
-
-### ORP Sensor
+## Refreshing the pH and ORP Probes
