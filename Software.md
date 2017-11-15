@@ -3,10 +3,9 @@ SQUIDs leaving Eawag are set up such that upon start, the booting software looks
 If FIRMWARE.BIN is found on the SD card it reads it and saves it to its program memory. So now if you remove FIRMWARE.BIN it will still execute the last FIRMWARE.BIN it found and saved on its internal memory.
 
 ## Downloading Files from github
-Follow the links in the software directory until you see the file you would like to download. Then right click on the filename and select "Save as..". That will allow you to download/save the file where you want.
+Follow the links in the software directory until you see the file you would like to download. Then click on the filename and the file opens in the integrated editor/viewer. On the top right, there is a button called "Raw", click it and the file opens fully. Right click anywhere on the page and select "Save as..."
 
-![downloadfiles](https://github.com/eawag-squid/SQUID/blob/master/img/downloadfiles.JPG)
-
+It will try to save text documents as "*.txt" file. Make sure you keep the correct file name extension like .CFG or .BIN
 
 ## Updating the Software
 To update the software, download the [Latest Version](https://github.com/eawag-squid/SQUID/tree/master/software/mainprograms). The software versions are simply numbered in increments. No fancy software numbering scheme here. Then proceed as follows (capital letters do matter):
