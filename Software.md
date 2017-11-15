@@ -3,7 +3,7 @@ SQUIDs leaving Eawag are set up such that upon start, the booting software looks
 If FIRMWARE.BIN is found on the SD card it reads it and saves it to its program memory. So now if you remove FIRMWARE.BIN it will still execute the last FIRMWARE.BIN it found and saved on its internal memory.
 
 ## Downloading Files from github
-Follow the links in the software directory until you see the file you would like to download. Then click on the filename and the file opens in the integrated editor/viewer. On the top right, there is a button called "Raw", click it and the file opens fully. Right click anywhere on the page and select "Save as..."
+Follow the links in the software directory until you see the file you would like to download. Then click on the filename and the file opens in the integrated editor/viewer. Now check the page. Either you have a "Download" button at the bottom of the page or on the top right, there is a button called "Raw". If there is a "Download" button (should be for *.BIN files) simply click it. If there is not, click the "Raw" button and the file opens fully. Right click anywhere on the page and select "Save as..."
 
 It will try to save text documents as "*.txt" file. Make sure you keep the correct file name extension like .CFG or .BIN
 
