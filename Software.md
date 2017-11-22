@@ -7,6 +7,11 @@ Follow the links in the software directory until you see the file you would like
 
 It will try to save text documents as "*.txt" file. Make sure you keep the correct file name extension like .CFG or .BIN
 
+### Show File Extensions on SDCard
+
+Make sure you turn on "Show file extensions" in Windows Explorer. If you do not turn this on, your SENS.CFG and RTC.CFG may actually be SENS.CFG.TXT and RTC.CFG.TXT without showing itself. Follow [this link to the official Microsoft instructions].(https://support.microsoft.com/en-us/help/865219/how-to-show-or-hide-file-name-extensions-in-windows-explorer)here for instructions
+
+
 ## Updating the Software
 To update the software, download the [Latest Version](https://github.com/eawag-squid/SQUID/tree/master/software/mainprograms). The software versions are simply numbered in increments. No fancy software numbering scheme here. Then proceed as follows (capital letters do matter):
 
