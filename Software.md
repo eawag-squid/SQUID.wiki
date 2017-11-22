@@ -9,7 +9,7 @@ It will try to save text documents as "*.txt" file. Make sure you keep the corre
 
 ### Show File Extensions on SDCard
 
-Make sure you turn on "Show file extensions" in Windows Explorer. If you do not turn this on, your SENS.CFG and RTC.CFG may actually be SENS.CFG.TXT and RTC.CFG.TXT without showing itself. Follow [this link to the official Microsoft instructions].(https://support.microsoft.com/en-us/help/865219/how-to-show-or-hide-file-name-extensions-in-windows-explorer)here for instructions
+Make sure you turn on "Show file extensions" in Windows Explorer. If you do not turn this on, your SENS.CFG and RTC.CFG may actually be SENS.CFG.TXT and RTC.CFG.TXT without showing itself. Follow [this link to the official Microsoft instructions].(https://support.microsoft.com/en-us/help/865219/how-to-show-or-hide-file-name-extensions-in-windows-explorer)here for instructions. An easy way to tell: if your SDCard contains files "DATA0001", "DATA0003" etc and not "DATA0001.TXT" and/or "DATA0003.TXT" then your extensions are not yet showing.
 
 
 ## Updating the Software
