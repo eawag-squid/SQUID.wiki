@@ -1,3 +1,9 @@
+## Sensors
+- Temperature Sensor: PT1000 Class B, according to EN60751 2-wire technology, obtained at [SensorShop24](https://www.sensorshop24.de/temperaturfuehler/kabelfuehler/kabelfuehler-solarfuehler-mit-silikon-leitung/kabelfuehler-3-x-30mm-bis-200-c-15df65d/a-11242/) Part number: KS-PT1000-1.0-330-2L
+
+- pH Probe: 
+
+
 ## Temperature Sensor
 The temperature is mesured with a PT1000 connected to a full bridge. The measurement range lies between about 0.5°C to 65°C. This sensor is always on. There is no need for special care or storage procedure.
 
