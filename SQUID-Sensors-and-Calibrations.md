@@ -5,7 +5,7 @@
 
 - EC probe: Hanna Instruments [HI73311](https://hannainst.com/hi73311.html), obtained through Hanna Instruments directly. 
 
-- ORP electrode: Hanna Instruments [HI73120](https://hannainst.com/hi73120.html)
+- ORP electrode: Hanna Instruments [HI73120](https://hannainst.com/hi73120.html), obtained through Hanna Instruments directly. 
 
 ## Temperature Sensor
 The temperature is mesured with a PT1000 connected to a full bridge. The measurement range lies between about 0.5°C to 65°C. This sensor is always on. There is no need for special care or storage procedure.
