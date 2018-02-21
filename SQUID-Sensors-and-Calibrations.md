@@ -38,7 +38,7 @@ pH readings on the SQUID depend quite a bit on temperature. And we mean not only
 
 At that time I usually stopped the SQUIDs and downloaded the data before restarting at the next pH level. I repeated these measurements for pH 4, 7, 10 and temperatures 10/15°C, 25/30°C, 40/45°. To create a solution of around pH = 10, I used a few milliliters of sodium hydroxide solution. Baking soda may also work, but notice that adding baking soda will increase dramatically the EC. Using this method, I obtained data sets likes these (SQUID serial number 17-022):
 
-
+![pH_17-022](https://github.com/eawag-squid/SQUID/blob/master/img/pH_17-022.png)
 
 
 Three pH values at three temperatures were measured.
