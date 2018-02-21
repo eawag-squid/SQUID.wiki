@@ -18,7 +18,7 @@ Notice: using ice water for a 0°C reference is not going to work. I cannot guar
 Turn off the SQUID and get the data off the MicroSD card. Import the data into your favorite data processing tool (Excel, R, Matlab, Octave...) and calculate your thermometer model.
 
 ## pH and ORP Probes
-The calibration of the high-quality pH and ORP probes can already be tricky, let alone the calibration of our "low-cost" devices. Mildly formulated, they have been giving us headaches. A few things however were discovered.
+Calibrating high-quality pH and ORP probes can already be tricky, let alone the calibration of our "low-cost" devices. Mildly formulated, they have been giving us headaches. A few things however were discovered.
 
 - pH probes MUST be stored in 3M KCL solution all the time. They react very sensitively to less-than-optimal storage conditions. The best results have been achieved by removing the pH probe using the supplied tool and "soaking" the probe in 3M KCL solution over night.
 
