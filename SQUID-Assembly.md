@@ -12,8 +12,9 @@ Repeat the same with the ledge on the dome. I cut off a small strip of sandpaper
 
 ![Window3](https://github.com/eawag-squid/SQUID/blob/master/img/Window_3.JPG)
 
-Finally, I used Acetone to clean all surfaces that are about to come in contact with the epoxy.
+Finally, I used Acetone to clean all surfaces that are about to come in contact with the epoxy (dome and Plexiglas).
 
+## Epoxy
 ![Window4](https://github.com/eawag-squid/SQUID/blob/master/img/Window_4.JPG)
 
 ![Window5](https://github.com/eawag-squid/SQUID/blob/master/img/Window_5.JPG)
