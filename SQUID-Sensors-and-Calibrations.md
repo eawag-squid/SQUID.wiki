@@ -42,7 +42,7 @@ At that time I usually stopped the SQUIDs and downloaded the data before restart
 
 The "sideways movement" along the temperature axis is due to the cooling of the beaker contents as it just sits. For this set of data, we can now apply a least-square fit for a model - for example - of the form:
 
-pH(x,y) = p00 + p10*x + p01*y + p20*x^2 + p11*x*y + p02*y^2
+pH(x,y) = p00 + p10 x + p01 y + p20 x^2 + p11 x y + p02 y^2
 
 where 
 
