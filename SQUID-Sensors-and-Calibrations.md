@@ -26,7 +26,13 @@ Calibrating high-quality pH and ORP probes can already be tricky, let alone the 
 
 
 ### Calibrating the pH Probes
+pH readings on the SQUID depend quite a bit on temperature. And this is not only the well-known and documented and understood temperature dependence of pH measurements, but a systematic error due to the probe quality and electronics design. Therefore, a 3x3 calibration design (3 temperatures, 3 pH values) was designed. The procedure is a follows:
 
+1. Use a small bucket or large beaker and prepare a solution of roughly pH = 4 using normal tap water. The obtain a solution of roughly pH = 4 I added a few milliliters of sulfuric acid which I happened to have around.
+
+2. Turn on the SQUID and place it inside, at same time measure temperature and pH of the solution using a reference device. We use two [HACH HQ40d](https://uk.hach.com/hqd-meters-intellical-probes/hqd-portable-meters/family?productCategoryId=25114273672) handheld devices. One measures pH and ORP, the other one measures 
+
+Three pH values at three temperatures were measured.
 
 ### Refreshing the pH and ORP Probes with the Fabric Strip
 The ORP and pH probes have a tendency to get a bit slow and erratic if they have not been used for a long time, or if they have dried up in storage. The pH probe should always keep its yellow cap on if it is not used and the little piece of sponge in the cap should be kept moist with 3 mol/L KCL solution. If storage solution is not available use pH 4 buffer solution.
