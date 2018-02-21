@@ -28,7 +28,7 @@ Calibrating high-quality pH and ORP probes can already be tricky, let alone the 
 ### Calibrating the pH Probes
 pH readings on the SQUID depend quite a bit on temperature. And we mean not only the well-known, documented and understood temperature dependence of pH measurements, but a systematic error due to the probe quality and electronics design. Therefore, a 3x3 calibration design (3 temperatures, 3 pH values) was designed. The procedure is a follows:
 
-1. Use a small bucket or large beaker and prepare a solution of roughly pH = 4 using normal tap water. The obtain a solution of roughly pH = 4 I added a few milliliters of sulfuric acid which I happened to have around. But any acid may work, even lemon juice.
+1. Use a small bucket or large beaker and prepare a solution of roughly pH = 4 using normal tap water. To obtain a solution of roughly pH = 4, I added a few milliliters of sulfuric acid, which I happened to have around. But any acid may work, even lemon juice.
 
 2. Turn on the SQUID and place it inside the container, at the same time start measuring temperature and pH of the solution using a reference device. We use two [HACH HQ40d](https://uk.hach.com/hqd-meters-intellical-probes/hqd-portable-meters/family?productCategoryId=25114273672) handheld devices. One measures pH and ORP, the other one measures pH (for comparison) and EC. The regularly calibrated using standard calibration buffer solutions for pH, ORP, and EC. Each of these probes measures temperature at the same time which you get for free in the data file. Normal tap water in Switzerland is anywhere between 10 and 14°C, I used that as the low temperature point.
 
@@ -36,7 +36,7 @@ pH readings on the SQUID depend quite a bit on temperature. And we mean not only
 
 4. Repeat step 3 for another temperature step up to about 40 to 45°C. 
 
-At that time I usually stopped the SQUIDs and downloaded the data before restarting at the next pH level. I repeated these measurements for pH 4, 7, 10 and temperatures 10/15°C, 25/30°C, 40/45° and obtained data sets likes these:
+At that time I usually stopped the SQUIDs and downloaded the data before restarting at the next pH level. I repeated these measurements for pH 4, 7, 10 and temperatures 10/15°C, 25/30°C, 40/45°. To create a solution of around pH = 10, I used a few milliliters of sodium hydroxide solution. Baking soda may also work, but notice that adding baking soda will increase dramatically the EC. Using this method, I obtained data sets likes these (SQUID serial number 17-022):
 
 
 
