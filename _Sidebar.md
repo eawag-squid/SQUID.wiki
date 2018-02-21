@@ -14,7 +14,9 @@
 
 2. [SQUID Sensors and Calibrations](https://github.com/eawag-squid/SQUID/wiki/SQUID-Sensors-and-Calibrations)
 
-    2.1 [Thermometer](https://github.com/eawag-squid/SQUID/wiki/SQUID-Sensors-and-Calibrations#temperature-sensor)
+    2.1 [Sensor Specs](https://github.com/eawag-squid/SQUID/wiki/SQUID-Sensors-and-Calibrations#sensors)
+
+    2.2 [Thermometer](https://github.com/eawag-squid/SQUID/wiki/SQUID-Sensors-and-Calibrations#temperature-sensor)
 
     
 3.  [Software](https://github.com/eawag-squid/SQUID/wiki/Software)
