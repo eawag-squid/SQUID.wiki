@@ -16,3 +16,6 @@
 
     
 3.  [Software](https://github.com/eawag-squid/SQUID/wiki/Software)
+
+4.  [Assembly](https://github.com/eawag-squid/SQUID/wiki/SQUID-Assembly)
+
