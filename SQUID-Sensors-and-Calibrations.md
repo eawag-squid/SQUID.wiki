@@ -36,12 +36,23 @@ pH readings on the SQUID depend quite a bit on temperature. And we mean not only
 
 4. Repeat step 3 for another temperature step up to about 40 to 45°C. 
 
-At that time I usually stopped the SQUIDs and downloaded the data before restarting at the next pH level. I repeated these measurements for pH 4, 7, 10 and temperatures 10/15°C, 25/30°C, 40/45°. To create a solution of around pH = 10, I used a few milliliters of sodium hydroxide solution. Baking soda may also work, but notice that adding baking soda will increase dramatically the EC. Using this method, I obtained data sets likes these (SQUID serial number 17-022):
+At that time I usually stopped the SQUIDs and downloaded the data before restarting at the next pH level. I repeated these measurements for pH 4, 7, 10 and temperatures 10/15°C, 25/30°C, 40/45°. To create a solution of around pH = 10, I used a few milliliters of sodium hydroxide solution. Baking soda may also work, but notice that adding baking soda will increase dramatically the EC. Using this method, I obtained data sets likes these (SQUID serial number 17-022), plotting pH raw counts vs. temperature raw counts:
 
 ![pH_17-022](https://github.com/eawag-squid/SQUID/blob/master/img/pH_17-022.png)
 
+The "sideways movement" along the temperature axis is due to the cooling of the beaker contents as it just sits. For this set of data, we can now apply a least-square fit for a model - for example - of the form:
 
-Three pH values at three temperatures were measured.
+pH(x,y) = p00 + p10*x + p01*y + p20*x^2 + p11*x*y + p02*y^2
+
+where 
+
+- x = raw temperature count
+- y = raw pH count
+
+Then we obtain something like this:
+
+![17-022_modelled](https://github.com/eawag-squid/SQUID/blob/master/img/pH_17-022_modelled.png)
+
 
 ### Refreshing the pH and ORP Probes with the Fabric Strip
 The ORP and pH probes have a tendency to get a bit slow and erratic if they have not been used for a long time, or if they have dried up in storage. The pH probe should always keep its yellow cap on if it is not used and the little piece of sponge in the cap should be kept moist with 3 mol/L KCL solution. If storage solution is not available use pH 4 buffer solution.
