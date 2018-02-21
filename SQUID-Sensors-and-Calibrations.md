@@ -20,10 +20,12 @@ Turn off the SQUID and get the data off the MicroSD card. Import the data into y
 ## pH and ORP Probes
 Calibrating high-quality pH and ORP probes can already be tricky, let alone the calibration of our "low-cost" devices. Mildly formulated, they have been giving us headaches. A few things however were discovered.
 
-- pH probes MUST be stored in 3M KCL solution all the time if not in use for actual measurements. They react very sensitively to less-than-optimal storage conditions. The best results have been achieved by removing the pH probe from the SQUID using the supplied tool and "soaking" the probe in 3M KCL solution over night.
+- these low-cost pH probes MUST be stored in 3M KCL solution all the time if not in use for actual measurements. They react very sensitively to less-than-optimal storage conditions. The best results have been achieved by removing the pH probe from the SQUID using the supplied tool and "soaking" the probe in 3M KCL solution over night.
 
-- pH and ORP measurements are sensitive to the measurement cycle. We noticed that the pH and ORP measurements influence each other and therefore, one sensor (e.g. pH) must be turned off before the other (e.g. ORP) can be turned on. When the pH probe is turned back on, it passes through quite a long transient/settling phase of several seconds. We have experimented with various time settings (you can set this time in SENS_V3.CFG (or higher versions). Settling times of at least 15 s give much better results than the default 6.5 s on the 10 s measurement cycle.
+- pH and ORP measurements are sensitive to the measurement cycle. We noticed that the pH and ORP measurements influence each other and therefore, one sensor (e.g. pH) must be turned off before the other (e.g. ORP) can be turned on. When the pH probe is turned back on, it passes through quite a long transient/settling phase of several seconds. We have experimented with various time settings (you can set this time in SENS_V3.CFG (or higher versions). Settling times of at least 15 s for the pH probe (5s for ORP) on a 30 s cycle give much better results than the default 6.5 s (1.5 s for ORP) on the 10 s measurement cycle.
 
+
+### Calibrating the pH Probes
 
 
 ### Refreshing the pH and ORP Probes with the Fabric Strip
