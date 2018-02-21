@@ -7,7 +7,7 @@
 
 - ORP electrode: Hanna Instruments [HI73120](https://hannainst.com/hi73120.html), obtained through Hanna Instruments directly. 
 
-## Temperature Sensor
+## Thermometer
 The temperature is mesured with a PT1000 connected to a full bridge. The measurement range lies between about 0.5°C to 65°C. This sensor is always on. There is no need for special care or storage procedure.
 
 ### Calibrating the Thermometer
