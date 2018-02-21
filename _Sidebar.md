@@ -19,3 +19,4 @@
 
 4.  [Assembly](https://github.com/eawag-squid/SQUID/wiki/SQUID-Assembly)
 
+    4.1 [Window Bonding](https://github.com/eawag-squid/SQUID/wiki/SQUID-Assembly#window-bonding)
