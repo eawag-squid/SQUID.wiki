@@ -26,11 +26,20 @@ Calibrating high-quality pH and ORP probes can already be tricky, let alone the 
 
 
 ### Calibrating the pH Probes
-pH readings on the SQUID depend quite a bit on temperature. And this is not only the well-known and documented and understood temperature dependence of pH measurements, but a systematic error due to the probe quality and electronics design. Therefore, a 3x3 calibration design (3 temperatures, 3 pH values) was designed. The procedure is a follows:
+pH readings on the SQUID depend quite a bit on temperature. And we mean not only the well-known, documented and understood temperature dependence of pH measurements, but a systematic error due to the probe quality and electronics design. Therefore, a 3x3 calibration design (3 temperatures, 3 pH values) was designed. The procedure is a follows:
 
-1. Use a small bucket or large beaker and prepare a solution of roughly pH = 4 using normal tap water. The obtain a solution of roughly pH = 4 I added a few milliliters of sulfuric acid which I happened to have around.
+1. Use a small bucket or large beaker and prepare a solution of roughly pH = 4 using normal tap water. The obtain a solution of roughly pH = 4 I added a few milliliters of sulfuric acid which I happened to have around. But any acid may work, even lemon juice.
 
-2. Turn on the SQUID and place it inside, at same time measure temperature and pH of the solution using a reference device. We use two [HACH HQ40d](https://uk.hach.com/hqd-meters-intellical-probes/hqd-portable-meters/family?productCategoryId=25114273672) handheld devices. One measures pH and ORP, the other one measures 
+2. Turn on the SQUID and place it inside the container, at the same time start measuring temperature and pH of the solution using a reference device. We use two [HACH HQ40d](https://uk.hach.com/hqd-meters-intellical-probes/hqd-portable-meters/family?productCategoryId=25114273672) handheld devices. One measures pH and ORP, the other one measures pH (for comparison) and EC. The regularly calibrated using standard calibration buffer solutions for pH, ORP, and EC. Each of these probes measures temperature at the same time which you get for free in the data file. Normal tap water in Switzerland is anywhere between 10 and 14°C, I used that as the low temperature point.
+
+3. After a few minutes (usually at least 10 minutes), increase the temperature of the solution. I used a cheap [water heater](https://siroop.ch/wohnen-haushalt/kuechengeraete/wasserkocher). I poured about half the beaker content into the water heater and heated it up "some" (not too much). Once poured back into the beaker the temperature should be around 25 to 30°C. The pH readings on the reference device should not change much.
+
+4. Repeat step 3 for another temperature step up to about 40 to 45°C. 
+
+At that time I usually stopped the SQUIDs and downloaded the data before restarting at the next pH level. I repeated these measurements for pH 4, 7, 10 and temperatures 10/15°C, 25/30°C, 40/45° and obtained data sets likes these:
+
+
+
 
 Three pH values at three temperatures were measured.
 
