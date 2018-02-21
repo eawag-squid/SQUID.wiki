@@ -17,6 +17,8 @@ Finally, I used Acetone to clean all surfaces that are about to come in contact 
 ## Epoxy
 ![Window4](https://github.com/eawag-squid/SQUID/blob/master/img/Window_4.JPG)
 
+UHU endfest 300 two-component epoxy was used to bond the Plexiglas windows in place. The data for this product can be found [here](https://github.com/eawag-squid/SQUID/blob/master/files/uhu_plus_endfest_300_eng.pdf).
+
 ![Window5](https://github.com/eawag-squid/SQUID/blob/master/img/Window_5.JPG)
 
 ![Window6](https://github.com/eawag-squid/SQUID/blob/master/img/Window_6.JPG)
