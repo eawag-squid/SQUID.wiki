@@ -18,6 +18,8 @@
 
     2.2 [Thermometer](https://github.com/eawag-squid/SQUID/wiki/SQUID-Sensors-and-Calibrations#temperature-sensor)
 
+    2.3 [pH and ORP Probes](https://github.com/eawag-squid/SQUID/wiki/SQUID-Sensors-and-Calibrations#ph-and-orp-probes)
+
     
 3.  [Software](https://github.com/eawag-squid/SQUID/wiki/Software)
 
