@@ -53,6 +53,11 @@ Then we obtain something like this:
 
 ![17-022_modelled](https://github.com/eawag-squid/SQUID/blob/master/img/pH_17-022_modelled.png)
 
+This is still quite fickle. Because as you can see very quickly, I had to remove quite a bit of the messy transients around the temperature steps for the model to make any sense at all.
+
+When we then compare the reference measurement with the modelled data for the entire data set, we obtain something like this:
+
+![pH_17-022_modelvsHACH](https://github.com/eawag-squid/SQUID/blob/master/img/pH_17-022_modelvsHACH.png)
 
 ### Refreshing the pH and ORP Probes with the Fabric Strip
 The ORP and pH probes have a tendency to get a bit slow and erratic if they have not been used for a long time, or if they have dried up in storage. The pH probe should always keep its yellow cap on if it is not used and the little piece of sponge in the cap should be kept moist with 3 mol/L KCL solution. If storage solution is not available use pH 4 buffer solution.
