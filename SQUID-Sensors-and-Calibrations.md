@@ -59,6 +59,10 @@ When we then compare the reference measurement with the modelled data for the en
 
 ![pH_17-022_modelvsHACH](https://github.com/eawag-squid/SQUID/blob/master/img/pH_17-022_modelvsHACH.png)
 
+Well, it's not entirely "bad". But it's also not great. And certainly not anywhere near the resolution and accuracy we would like to have for a device that is meant to measure minute and slow changes in water parameters in a water package travelling down a sewer pipe.
+
+Nonetheless, we'll keep working on it. If anyone has a great idea how to improve this, I am very open for suggestions.
+
 ### Refreshing the pH and ORP Probes with the Fabric Strip
 The ORP and pH probes have a tendency to get a bit slow and erratic if they have not been used for a long time, or if they have dried up in storage. The pH probe should always keep its yellow cap on if it is not used and the little piece of sponge in the cap should be kept moist with 3 mol/L KCL solution. If storage solution is not available use pH 4 buffer solution.
 
