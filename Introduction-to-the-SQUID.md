@@ -10,6 +10,8 @@ The following items are contained in a SQUID set:
 - MicroSD Card reader to get your data onto your computer
 - grey plastic flip-top transport container
 
+![SQUIDPackage](https://github.com/eawag-squid/SQUID/blob/master/img/SQUID Kit.JPG)
+
 ## Basic Operation of the SQUID
 
 ### Opening and Closing the SQUID
