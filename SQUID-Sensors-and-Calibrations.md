@@ -1,3 +1,5 @@
+**Important: This section is valid for the latest hardware generation and with Firmware V5 or newer.**
+
 ## Sensors
 - Temperature Sensor: PT1000 Class B, according to EN60751 2-wire technology, obtained at [SensorShop24](https://www.sensorshop24.de/temperaturfuehler/kabelfuehler/kabelfuehler-solarfuehler-mit-silikon-leitung/kabelfuehler-3-x-30mm-bis-200-c-15df65d/a-11242/) Part number: KS-PT1000-1.0-330-2L
 
@@ -22,57 +24,56 @@ Calibrating high-quality pH and ORP probes can already be tricky, let alone the 
 
 - these low-cost pH probes MUST be stored in 3M KCL solution all the time if not in use for actual measurements. They react very sensitively to less-than-optimal storage conditions. The best results have been achieved by removing the pH probe from the SQUID using the supplied tool and "soaking" the probe in 3M KCL solution over night.
 
-- pH and ORP measurements are sensitive to the measurement cycle. We noticed that the pH and ORP measurements influence each other and therefore, one sensor (e.g. pH) must be turned off before the other (e.g. ORP) can be turned on. When the pH probe is turned back on, it passes through quite a long transient/settling phase of several seconds. We have experimented with various time settings (you can set this time in SENS_V3.CFG (or higher versions). Settling times of at least 15 s for the pH probe (5s for ORP) on a 30 s cycle give much better results than the default 6.5 s (1.5 s for ORP) on the 10 s measurement cycle.
+The very first series still had no galvanic separation between pH and ORP front-end electronics. With the introduction of a new board, this could be corrected and achieve very stable readings.
+The pH and ORP sensor signal is amplified by a high-quality instrument amplifier (G<sub>INA</sub>= -6.618 for pH and G<sub>INA</sub>= 1.417 ) and the signal is then digitized with a 16 analog-to-digital converter (ADC). The digital interface to the ADC is then passed through an isolator.
+To properly drive the unipolar input of the ADC, a reference voltage added to the bipolar output of the instrumentation amplifier is needed. Via an operational amplifier between the instrument amplifier and the ADC, the sensor signal is amplified by G<sub>signal</sub> = -1.5 and Vref is added. Vref also experiences gain (G<sub>Vref</sub> = 2.5). The reference voltage is also digitized and can then be subtracted in the microcontroller. In order to determine the effective mV input signal of the sensor, the digital raw value in the microcontroller must be recalculated by the gain factor. This gain factor is constant but may include a small offset voltage which can be eliminated by calibration.
+
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;V_{\text{ph|ORP}}=\frac{V_{\text{adc}}-V_{\text{ref}}*G_{\text{Vref}}}{G_{\text{signal}}*G_{\text{INA}}}"  />
+
+Vadc and Vref are the analog voltages and can be calculated from the digital raw values
+
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;V=RAW*\frac{4096}{2^{15}}"  />
+
+* RAW: 	Digital raw value in the range from 0..32768
+* 4.096: 	Maximum input voltage range of the ADC
 
 
 ### Calibrating the pH Probes
-pH readings on the SQUID depend quite a bit on temperature. And we mean not only the well-known, documented and understood temperature dependence of pH measurements, but a systematic error due to the probe quality and electronics design. Therefore, a 3x3 calibration design (3 temperatures, 3 pH values) was designed. The procedure is a follows:
+The calibration of the sensors is done with a three-point calibration and assuming that the sensors are linear between the reference points. From the sensor mV signal the according pH value can be calculated.
+At pH 7, the sensor should deliver 0mV. The signal from the sensor, multiplied with a  slope, is added to pH7 and gives the pH value. 
 
-1. Use a small bucket or large beaker and prepare a solution of roughly pH = 4 using normal tap water. To obtain a solution of roughly pH = 4, I added a few milliliters of sulfuric acid, which I happened to have around. But any acid may work, even lemon juice.
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;pH=7+\frac{V_{\text{calValuepH7}}-V_{\text{pH}}}{slope}"  />
 
-2. Turn on the SQUID and place it inside the container, at the same time start measuring temperature and pH of the solution using a reference device. We use two [HACH HQ40d](https://uk.hach.com/hqd-meters-intellical-probes/hqd-portable-meters/family?productCategoryId=25114273672) handheld devices. One measures pH and ORP, the other one measures pH (for comparison) and EC. They are regularly calibrated using standard calibration buffer solutions for pH, ORP, and EC. Each of these probes measures temperature at the same time which you get for free in the data file. Normal tap water in Switzerland is anywhere between 10 and 14°C, I used that as the low temperature point.
+The slope is calculated by
 
-3. After a few minutes (usually at least 10 minutes), increase the temperature of the solution. I used a cheap [water heater](https://siroop.ch/wohnen-haushalt/kuechengeraete/wasserkocher). I poured about half the beaker content into the water heater and heated it up "some" (not too much). Once poured back into the beaker the temperature should be around 25 to 30°C. The pH readings on the reference device should not change much.
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;slope=\frac{\Delta{mV}}{\Delta{pH}}"  />
 
-4. Repeat step 3 for another temperature step up to about 40 to 45°C. 
+In turn, the pH variation is determined from the difference between the effective pH values of the calibration solutions.
 
-At that time I usually stopped the SQUIDs and downloaded the data before restarting at the next pH level. I repeated these measurements for pH 4, 7, 10 and temperatures 10/15°C, 25/30°C, 40/45°. To create a solution of around pH = 10, I used a few milliliters of sodium hydroxide solution. Baking soda may also work, but notice that adding baking soda will increase dramatically the EC. Using this method, I obtained data sets likes these (SQUID serial number 17-022), plotting pH raw counts vs. temperature raw counts:
+For temperature compensation, an application note from HACH is referenced:
 
-![pH_17-022](https://github.com/eawag-squid/SQUID/blob/master/img/pH_17-022.png)
+_The temperature coefficient of a sample is normally not known. Therefore no table exists correlating sample pH with temperature, as known from pH buffer solutions. That is why no exact temperature compensation can be made with sample measurements. _
+_In order to correct the pH value of a sample to the calibration temperature, the following formula is commonly used in pH meter software._
 
-The "sideways movement" along the temperature axis is due to the cooling of the beaker contents as it just sits. For this set of data, we can now apply a least-square fit for a model - for example - of the form:
+<img src="https://latex.codecogs.com/svg.latex?\Large&space;slope_{\text{Tsample}}=slope_{\text{Tcal}}*\frac{T_{\text{sample}}+273.15}{T_{\text{cal}}+273.15K}"  />
 
-pH(x,y) = p00 + p10 x + p01 y + p20 x^2 + p11 x y + p02 y^2
+Where 
+* T: 	temperature °C 
+* cal:	calibration
 
-where 
+With the new calculated slopeT sample from the mV signal, the pH of the sample can be calculated at sample temperature Tsample. A linear relationship is assumed between sample pH and temperature.
+For a recalibration, we recommend this procedure:
+* The SQUID is switched on and placed for a few minutes in standardized buffer solutions pH4, pH7 and pH10.
+* Readout the latest data file from the SD card
+Subsequently,
+* read the measured mV values ("pHmV", for example 0.173706 if one measures at Buffer pH4) and enter that in SENS_V5.CFG at "pHcal4",
+* repeat the same at pH7 and pH10 and replace accordingly with "pHcal7" and "pHcal10"
+* enter the measured temperature of the buffer solution at "pHcalT"
+IN CASE the buffer solutions are not exactly 4.0, 7.0 or 10.0, you can adjust the effective pH value (reference) at "pHref4", "pHref7", "pHref10"
 
-- x = raw temperature count
-- y = raw pH count
+## ORP calibration
 
-Then we obtain something like this:
-
-![17-022_modelled](https://github.com/eawag-squid/SQUID/blob/master/img/pH_17-022_modelled.png)
-
-This is still quite fickle. Because as you can see very quickly, I had to remove quite a bit of the messy transients around the temperature steps for the model to make any sense at all.
-
-When we then compare the reference measurement with the modelled data for the entire data set, we obtain something like this:
-
-![pH_17-022_modelvsHACH](https://github.com/eawag-squid/SQUID/blob/master/img/pH_17-022_modelvsHACH.png)
-
-Well, it's not entirely "bad". But it's also not great. And certainly not anywhere near the resolution and accuracy we would like to have for a device that is meant to measure minute and slow changes in water parameters in a water package travelling down a sewer pipe.
-
-Nonetheless, we'll keep working on it. If anyone has a great idea how to improve this, I am very open for suggestions.
-
-### Refreshing the pH and ORP Probes with the Fabric Strip
-The ORP and pH probes have a tendency to get a bit slow and erratic if they have not been used for a long time, or if they have dried up in storage. The pH probe should always keep its yellow cap on if it is not used and the little piece of sponge in the cap should be kept moist with 3 mol/L KCL solution. If storage solution is not available use pH 4 buffer solution.
-
-Both the ORP and pH probes can be "rejuvenated" by pulling out about 5 mm on the fabric strip visible on the inside of the probe. 
-
-![ORP Before Refresh](https://github.com/eawag-squid/SQUID/blob/master/img/ORP_BeforeRefresh.JPG)
-
-This fabric strip forms a salt bridge serving as a connection to the internal reference electrode. To guarantee the proper function of this connection, the textile strip must be kept moist and clean (free of sticking debris). Using a pair of pointy tweezers *gently* pull on the strip about 5 mm and cut it back if it protrudes. I am writing *gently* because if you don't you will end up verifying - like I did - that the total length of the strip is about 45 mm...
-
-![ORP after refresh](https://github.com/eawag-squid/SQUID/blob/master/img/ORP_AfterRefresh.JPG)
+The calibration of the ORP measurement is exactly the same as for the pH. However, the sensor is much simpler and the measuring electronics itself has a maximum error of 1%. Therefore, in most cases a calibration should not be necessary.
 
 ## EC Probe
 
