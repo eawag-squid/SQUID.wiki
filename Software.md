@@ -23,13 +23,13 @@ To update the software, download the [Latest Version](https://github.com/eawag-s
 
 If you want to use software SQUID V2 or higher, a serial number must be programmed. SQUIDs leaving Eawag are preprpgrammed and no action is necessary. If one is building his own unit check here for programming: [Set the Serial Number](https://github.com/eawag-squid/SQUID/wiki/Software#setting-the-serial-number).
 
-Note: If you use SQUID V2 or higher you may use RTC.CFG to set the [Date and Time](https://github.com/eawag-squid/SQUID/wiki/Software#setting-date-and-time) and SENS.CFG to set your onboard calibrations.  
+Note: If you use SQUID V2 or higher you may use RTC.CFG to set the [Date and Time](https://github.com/eawag-squid/SQUID/wiki/Software#setting-date-and-time) and SENS_Vx.CFG to set your onboard calibrations.  
 
 
 ## Setting the Serial Number
 SQUIDs labelled with serial numbers 17-001 through 17-006 do not have the serial number set on the internal permanent memory. I only figured out how to do that after they already shipped. However, the respective FIRMWARE.BIN to do that can be downloaded here: [SerialNumbers](https://github.com/eawag-squid/SQUID/tree/master/software/serialnumber).
 
-**If you want to use the software SQUID V2 or higher, you must set the serial number first. I cannot guarantee it will work if you do not set it.**
+If you want to use software SQUID V2 or higher, a serial number must be programmed. SQUIDs leaving Eawag are preprpgrammed and no action is necessary. If one is building his own unit check here for programming: [Set the Serial Number](https://github.com/eawag-squid/SQUID/wiki/Software#setting-the-serial-number).
 
 To set your serial number proceed as follows: (capital letters do matter!)
 1. Change the name of FIRMWARE.BIN on the SD card of your SQUID to FIRMWARE.BIN.BACKUP or something you like
@@ -43,13 +43,14 @@ To set your serial number proceed as follows: (capital letters do matter!)
 8. Start the SQUID, it should start executing the previous software
 
 ## Setting Date and Time
+### SQUID without Bluetooth and Firmware Versions < FIRMWARE_V5.1
 SQUID version V2 and higher is capable of setting the date and time of the onboard realtime clock. To set the RTC, proceed as follows:
 
 1. If you do not already have it on the SD card, download the latest [RTC.CFG](https://github.com/eawag-squid/SQUID/tree/master/software/rtc.cfg) and save it to the SD card of the SQUID
 
 2. Open the RTC.CFG file using a text editor. The text contained in the file is simply:
 
-{"YY":"2017","MM":"11","DD":"8","hh":"14","mm":"0","ss":"0","GO":"0"}
+{"YY":"19","MM":"11","DD":"8","hh":"14","mm":"0","ss":"0","GO":"0"}
 
 3. Set the desired year (YY), month (MM), day (DD), hour (hh), minute (mm), second (ss). Note, that the text file follows the JSON format. There are seven pairs, each consisting of "TAG":"VALUE". The quotation marks and commas must be absolutely correct, otherwise the reading of the CFG file will fail. Only change the "VALUE" and make sure the quotation marks are ok. Set a time one or two minutes in the future and set the "GO" flag to "1".
 
@@ -59,6 +60,19 @@ SQUID version V2 and higher is capable of setting the date and time of the onboa
 
 6. The "GO" flag inside the RTC.CFG is reset after one pass. Otherwise it would keep setting the time over again with each start. Simply set the "GO" flag to "1" if you would like to make another change to the RTC.
 
+### SQUID with Bluetooth
+When connected to the SQUID using a terminal program, enter service mode by sending at least five times '*'. An menu will appear 
+```
+------------------------- MENU -------------------------
+1: Start Filemanager
+2: Show Version
+3: Set RTC
+0: Quit
+--------------------------------------------------------
+
+==> Enter numeric option:
+```
+Choose 3 'Set RTC' and follow the instructions.
 
 ## Setting the Onboard Calibration
 SQUID version V2 and higher is capable of setting the onboard calibration. This means instead of only writing the raw values to the data file, it will also print human readable sensor values for temperature in [°C], pH [pH], ORP [mV], and EC [uS/cm] to the file. At this point, only linear calibration curves of the form Y = aX + b can be set up and temperature compensations for pH, ORP, and EC need to be computed offline.
