@@ -67,6 +67,7 @@ When connected to the SQUID using a terminal program, enter service mode by send
 1: Start Filemanager
 2: Show Version
 3: Set RTC
+4: Reboot
 0: Quit
 --------------------------------------------------------
 
