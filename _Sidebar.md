@@ -20,6 +20,7 @@
 
     2.3 [pH and ORP Probes](https://github.com/eawag-squid/SQUID/wiki/SQUID-Sensors-and-Calibrations#ph-and-orp-probes)
 
+    2.4 [EC Probe](https://github.com/eawag-squid/SQUID/wiki/SQUID-Sensors-and-Calibrations#ec-probe)
     
 3.  [Software](https://github.com/eawag-squid/SQUID/wiki/Software)
 
