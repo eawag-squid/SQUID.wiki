@@ -70,7 +70,7 @@ Initializing EC... OK.
 Time, Traw, pHraw, ORPraw, EC_Rraw, EC_Iraw, T, pH, ORP, EC
 "Time": "2019-04-09 15:12:15" , "Traw": 371 , "T": 27.64 , "pHraw": 24035 , "pHmV": 0.0895 …
 ```
-During the measurement loop, a small menu can be called up at any time. For this must be sent five '*' (******).
+During the measurement loop, a small menu can be called up at any time. For this must be sent at least five * (*****).
 
 ```
 ------------------------- MENU -------------------------
