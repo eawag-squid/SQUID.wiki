@@ -1,6 +1,6 @@
 There are currently two versions of SQUID, one without and one with a built-in Bluetooth modem.
 
-The [Basic Operation](https://github.com/eawag-squid/SQUID/wiki/Introduction-to-the-SQUID#basic-operation-of-the-squid) described below is valid for both versions. The information can be found here for setting up and using the Bluetooth radio connection.
+The [Basic Operation](https://github.com/eawag-squid/SQUID/wiki/Introduction-to-the-SQUID#basic-operation-of-the-squid) described below is valid for both versions. Information about [Bluetooth Connection](https://github.com/eawag-squid/SQUID/wiki/SQUID-Bluetooth-Connection) can be found here for setting up and using the Bluetooth radio connection.
 
 ## Packing List
 The following items are contained in a SQUID set:
