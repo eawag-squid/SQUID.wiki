@@ -1,3 +1,7 @@
+There are currently two versions of SQUID, one without and one with a built-in Bluetooth modem.
+
+The basic operation described below is valid for both versions. The information can be found here for setting up and using the Bluetooth radio connection.
+
 ## Packing List
 The following items are contained in a SQUID set:
 
