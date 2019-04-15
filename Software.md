@@ -27,9 +27,7 @@ Note: If you use SQUID V2 or higher you may use RTC.CFG to set the [Date and Tim
 
 
 ## Setting the Serial Number
-SQUIDs labelled with serial numbers 17-001 through 17-006 do not have the serial number set on the internal permanent memory. I only figured out how to do that after they already shipped. However, the respective FIRMWARE.BIN to do that can be downloaded here: [SerialNumbers](https://github.com/eawag-squid/SQUID/tree/master/software/serialnumber).
-
-If you want to use software SQUID V2 or higher, a serial number must be programmed. SQUIDs leaving Eawag are preprpgrammed and no action is necessary. If one is building his own unit check here for programming: [Set the Serial Number](https://github.com/eawag-squid/SQUID/wiki/Software#setting-the-serial-number).
+SQUIDs leaving Eawag are preproprammed and no action is necessary. If you want to use software SQUID V2 or higher, a serial number must be programmed.  If one is building his own unit check here for programming: the respective FIRMWARE.BIN to do that can be downloaded here: [SerialNumbers](https://github.com/eawag-squid/SQUID/tree/master/software/serialnumber).
 
 To set your serial number proceed as follows: (capital letters do matter!)
 1. Change the name of FIRMWARE.BIN on the SD card of your SQUID to FIRMWARE.BIN.BACKUP or something you like
