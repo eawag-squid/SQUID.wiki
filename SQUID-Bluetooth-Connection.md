@@ -1,5 +1,3 @@
-# SQUID Bluetooth Connection
-
 With the latest hardware and software version, the SQUID can be reached wirelessly via a Bluetooth modem.
 The Bluetooth modem on the SQUID works in the Serial Port Profile (SPP) and is supported by the common OS drivers. The baud rate on the virtual COM port is 57600 baud.
 With a normal terminal program (Putty, Hterm, etc) , the current debug output stream can be viewed. It also allows to set the SQUID in a ZModem mode and thereby write bidirectional files directly from and to the SD card.
