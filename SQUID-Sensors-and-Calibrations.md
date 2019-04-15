@@ -179,7 +179,7 @@ impedance is below the threshold.
 
 In order to determine the optimal measurement frequency experiments
 using fixed resistors have been conducted. Therefore the AD5933 readout
-have been calibrated/converted as described under [AD5933 Gain Factor and System Phase](https://github.com/eawag-squid/SQUID/wiki/SQUID-Sensors-and-Calibrations###AD5933-Gain-Factor-and-System-Phase). Afterwards 7
+have been calibrated/converted as described under AD5933 Gain Factor and System Phase. Afterwards 7
 resistor values spaced evenly over the whole measurement range have been
 selected and measured using a DMM (Fluke 289): Rref = \[250.08, 470,
 4.711e3, 9.962e3, 22.084e3, 47.04e3, 100e3\]; %Ohm
