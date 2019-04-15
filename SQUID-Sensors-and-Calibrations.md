@@ -15,7 +15,7 @@ The temperature is mesured with a PT1000 connected to a full bridge. The measure
 ### Calibrating the Thermometer
 Turn on the SQUID and make sure it starts measuring - see [Basic Operation](https://github.com/eawag-squid/SQUID/wiki/Introduction-to-the-SQUID#basic-operation-of-the-squid). Put the SQUID into a fluid with a reference thermometer and take a few measurements. For example: get some tap water, which is probably around 12 to 14°C. Recall: 1 measurement takes 10s. Change the temperature to about 50°C by adding some hot water and repeat. Take down the temperature readings of the reference thermometer at both points.
 
-Notice: using ice water for a 0°C reference may not work. I cannot guarantee that the sensor will record anything at that temperature. 2°C is probably as low as you may get some signal. Also, too hot it also not good. While nothing will get damaged if you boil the living daylights out of the SQUID (side note: tests confirmed the SQUID does not become edible even after prolonged cooking), the temperature signal saturates/reaches the maximum value at around 65°C. So calibration points of about 10°C for the low side and 50°C for the high side are recommended.
+Notice: using ice water for a 0°C reference may not work. I cannot guarantee that the sensor will record anything at that temperature. 2°C is probably as low as you may get some signal. Also, too hot is not good aswell. While nothing will get damaged if you boil the living daylights out of the SQUID (side note: tests confirmed the SQUID does not become edible even after prolonged cooking), the temperature signal saturates/reaches the maximum value at around 65°C. So calibration points of about 10°C for the low side and 50°C for the high side are recommended.
 
 Turn off the SQUID and get the data off the MicroSD card. Import the data into your favorite data processing tool (Excel, R, Matlab, Octave...) and calculate your thermometer model.
 
@@ -61,7 +61,7 @@ Where
 * T: 	temperature °C 
 * cal:	calibration
 
-With the new calculated slopeT sample from the mV signal, the pH of the sample can be calculated at sample temperature Tsample. A linear relationship is assumed between sample pH and temperature.
+With the new calculated slopeTsample from the mV signal, the pH of the sample can be calculated at sample temperature Tsample. A linear relationship is assumed between sample pH and temperature.
 For a recalibration, we recommend this procedure:
 * The SQUID is switched on and placed for a few minutes in standardized buffer solutions pH4, pH7 and pH10.
 * Readout the latest data file from the SD card
@@ -179,7 +179,7 @@ impedance is below the threshold.
 
 In order to determine the optimal measurement frequency experiments
 using fixed resistors have been conducted. Therefore the AD5933 readout
-have been calibrated/converted as described under AD5933 Gain Factor and System Phase. Afterwards 7
+have been calibrated/converted as described under [AD5933 Gain Factor and System Phase](https://github.com/eawag-squid/SQUID/wiki/SQUID-Sensors-and-Calibrations###AD5933-Gain-Factor-and-System-Phase). Afterwards 7
 resistor values spaced evenly over the whole measurement range have been
 selected and measured using a DMM (Fluke 289): Rref = \[250.08, 470,
 4.711e3, 9.962e3, 22.084e3, 47.04e3, 100e3\]; %Ohm
