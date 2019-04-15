@@ -24,6 +24,8 @@ On the left side of the board stack you will find a small switch that says "on".
 
 ![OnSwitch](https://github.com/eawag-squid/SQUID/blob/master/img/OnSwitch.JPG)
 
+**Please make sure that you do not touch the electronics. This is sensitive to static discharge.**
+
 ### Getting your data
 The MicroSD Card is located at the back of the smallest board of the board stack. That small board is the processor board and the data stored on the back of it. Turn off the SQUID before you try yank out the MicroSD card. Access the card is not ideal, so you may want to use the provided tweezers. The card is of the type "push-push". So push it in, and it pops out half way for you to grab it. Gently pull it out of the card holder.
 
