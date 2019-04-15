@@ -93,7 +93,7 @@ If you want to make sure that a new file is created after leaving the menu, then
 ### Know Issues with Bluetooth
 
 We observed issues with standard Windows10 Bluetooth driver software. 
-When an USB to Bluetooth dongle is disconnected and connecet to adifferent USB port on your computer, all virtual COM ports are reassigned. This leads to problems that the according COM port is blocked by a hidden “Standard Serial over Bluetooth link (COMx)”!
+When an USB to Bluetooth dongle is disconnected and connected to a different USB port on your computer, all virtual COM ports are reassigned. This leads to problems that the according COM port is blocked by a hidden “Standard Serial over Bluetooth link (COMx)”!
 If that happens, check for hidden devices in Windows Device Manager and uninstall the doubled Generic Bluetooth Radio.
 
 
