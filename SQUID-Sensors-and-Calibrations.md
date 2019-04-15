@@ -179,7 +179,7 @@ impedance is below the threshold.
 
 In order to determine the optimal measurement frequency experiments
 using fixed resistors have been conducted. Therefore the AD5933 readout
-have been calibrated/converted as described in section 1. Afterwards 7
+have been calibrated/converted as described under AD5933 Gain Factor and System Phase. Afterwards 7
 resistor values spaced evenly over the whole measurement range have been
 selected and measured using a DMM (Fluke 289): Rref = \[250.08, 470,
 4.711e3, 9.962e3, 22.084e3, 47.04e3, 100e3\]; %Ohm
@@ -213,7 +213,7 @@ Constants:
 
 -   kCell: Cell constant of the used EC probe (in the squid case: single
     electrodes HANNA HI73311)\
-    Detailed kCell calculation/calibration is described in section 5.
+    Detailed kCell calculation/calibration is described in the following section.
     \[Unit: cm^-1^\]
 
 -   α: Temperature compensation factor in X%/°C
@@ -224,7 +224,7 @@ Source: ["**CONDUCTIVITY THEORY AND MEASUREMENT**"](https://iccontrols.com/wp-co
 
 For the calculation of the cell constant an approach using a solution
 with a known conductivity (reference measurement or standard) and the
-equation from section 4 shows promising results (in comparison to a
+equation from previous section shows promising results (in comparison to a
 mechanical analysis of the electrode).
 
 <!--- $$\mathbf{\text{kCell}} = EC*\ \text{Re}\left( \mathbf{Z} \right)*\ \left( 1 + \left( \frac{\mathbf{\alpha}}{100} \right)*\left( \mathbf{T} - 25{^\circ}C \right) \right)$$ -->
