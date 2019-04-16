@@ -313,7 +313,7 @@ calibrations) have been performed:
 
 3.  Reference measurement Squid vs. WTW.\
     Starting at Nanopure Water with very low conductivity (should be
-    18.2 MOhm -- cm, measured: \~1.4uS/cm with WTW) we added a few drops
+    18.2 MOhm -- cm, measured: \~1.4uS/cm with WTW) we repeatedly added a few drops
     of 3m KCL Solution, mixed the liquid and collected the following
     data points:
 
