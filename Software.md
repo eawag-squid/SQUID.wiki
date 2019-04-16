@@ -1,7 +1,10 @@
 SQUIDs leaving Eawag are set up such that upon start, the booting software looks for a file with the name "FIRMWARE.BIN" on the SD card. This provides us an easy way to update and/or change the software for you, even if you don't have a programming device.
 
-If FIRMWARE.BIN is found on the SD card it reads it and saves it to its program memory. So now if you remove FIRMWARE.BIN it will still execute the last FIRMWARE.BIN it found and saved on its internal memory.
+If a FIRMWARE.BIN file is found on the SD card it reads it and saves it to its program memory. If the FIRMWARE.BIN file is removed or not present on startup the squid will still start and execute the last successfully loaded FIRMWARE.BIN contained in the internal memory.
+Further, two additional config files are needed to facilitate the sensor calibration and a basic way to set the RTC Time of the squid (SENS.CFG and RTC.CFG). A more detailed description for the usage of the individual files is included below.
 
+With the latest contribution (starting at firmware version 5.1) bluetooth support including a filetransfer protocol has been added assumed your SQUID hardware is already equipped with a bluetooth module. For Windows users a tool with a graphical user interface (see SquidZGUI Windows utility) has been developed to simplify the data transfer. 
+ 
 ## Downloading Files from github
 Follow the links in the software directory until you see the file you would like to download. Then click on the filename and the file opens in the integrated editor/viewer. Now check the page. Either you have a "Download" button at the bottom of the page or on the top right, there is a button called "Raw". If there is a "Download" button (should be for *.BIN files) simply click it. If there is not, click the "Raw" button and the file opens fully. Right click anywhere on the page and select "Save as..."
 
@@ -9,7 +12,7 @@ It will try to save text documents as "*.txt" file. Make sure you keep the corre
 
 ### Show File Extensions on SDCard
 
-Make sure you turn on "Show file extensions" in Windows Explorer. If you do not turn this on, your SENS.CFG and RTC.CFG may actually be SENS.CFG.TXT and RTC.CFG.TXT without showing itself. Follow [this link to the official Microsoft instructions].(https://support.microsoft.com/en-us/help/865219/how-to-show-or-hide-file-name-extensions-in-windows-explorer)here for instructions. An easy way to tell: if your SDCard contains files "DATA0001", "DATA0003" etc and not "DATA0001.TXT" and/or "DATA0003.TXT" then your extensions are not yet showing.
+Make sure you turn on "Show file extensions" in Windows Explorer. If you do not turn this on, your SENS.CFG and RTC.CFG may actually be SENS.CFG.TXT and RTC.CFG.TXT without showing itself. Follow [this link](https://support.microsoft.com/en-us/help/865219/how-to-show-or-hide-file-name-extensions-in-windows-explorer) to the official Microsoft instructions. An easy way to tell: if your SDCard contains files "DATA0001", "DATA0003" etc and not "DATA0001.TXT" and/or "DATA0003.TXT" then your extensions are not yet showing.
 
 
 ## Updating the Software
@@ -41,7 +44,7 @@ To set your serial number proceed as follows: (capital letters do matter!)
 8. Start the SQUID, it should start executing the previous software
 
 ## Setting Date and Time
-### SQUID without Bluetooth and Firmware Versions < FIRMWARE_V5.1
+### SQUID without Bluetooth and Firmware Versions < 5.1
 SQUID version V2 and higher is capable of setting the date and time of the onboard realtime clock. To set the RTC, proceed as follows:
 
 1. If you do not already have it on the SD card, download the latest [RTC.CFG](https://github.com/eawag-squid/SQUID/tree/master/software/rtc.cfg) and save it to the SD card of the SQUID
