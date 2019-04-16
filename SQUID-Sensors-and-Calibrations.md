@@ -214,7 +214,7 @@ Constants:
 -   kCell: Cell constant of the used EC probe (in the squid case: single
     electrodes HANNA HI73311)\
     Detailed kCell calculation/calibration is described in the following section.
-    \[Unit: cm^-1^\]
+    \[Unit: cm^-1\]
 
 -   α: Temperature compensation factor in X%/°C
 
