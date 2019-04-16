@@ -110,13 +110,21 @@ The installer has been successfully tested under Windows 7 and 10.
 ### Usage
 ![EC_calValues](https://github.com/eawag-squid/SQUID/blob/master/img/Squid_ZGUI.png)
 
-The UI is grouped in four elements:
-1)
-2)
-3)
-4)
+The UI is grouped in four control elements:
+1) Serial port connection:  
+contains all of the necessary control elements to select and open a serial connection on the selected COM port. The list of available ports is updated when the application is started or the refresh button (R) is pressed. When the connection is established the formerly named connect button is repurposed to close the connection again (Disconnect).
 
-In a first step it's necessary to open a serial port connection to the SQUID device (please make sure that you have followed the instructions [here](https://github.com/eawag-squid/SQUID/wiki/SQUID-Bluetooth-Connection) to pair the SQUID with your computers bluetooth adapter!). 
+2) CFG file send controls:  
+consists of a file browser that let's you select a .CFG file and a button to send the file at the path written in the box to the SQUID SD card.
+
+3) Status output:  
+prints out enlightening messages hinting at whats going on in the background or if the file transfer was successful...
+
+4) SD file download:  
+this control panel contains a list of all files available on the SQUID SD card, a browser to select the directory to place the downloaded files into, a choice between two download modi and OK/Cancel buttons to start the file download. When the "Download selected" mode is active only the files selected in the filelist will be downloaded (multiple selections are possible)
+
+
+In a first step it's necessary to open a serial port connection to the SQUID device (please make sure that you have followed the instructions [here](https://github.com/eawag-squid/SQUID/wiki/SQUID-Bluetooth-Connection) to pair the SQUID with your computers bluetooth adapter!). Afterwards the available filelist is presented, all buttons are accessible (enabled) and the status output states that the SQUID and tool are ready to transfer files ("SQUID file transfer ready!). After a successful file download (selected or all files) the selected file path containing all the downloaded files is opened.
 
 Remarks:
 >If the SPP connection to a SQUID device is opened the SQUID_zGUI tool tries to get the list of available >files on the SQUID SD card. This process can take up to 30 seconds - please be patient.
@@ -129,6 +137,15 @@ Remarks:
 ## DIY Development
 ### SQUID_zGUI PyQt development
 The development of the GUI is based on python using PyQT for the graphical representation. The table below contains the used IDEs and the most important plugins.
+
+two classes and the modem package 
+top class handling the gui and instatiating the zmodem communication class.
+zmodem communication class abstracts the zmodem receive and send functions and manages the SQUID menu and Zmodem menu navigation.
+
+The SQUID_zGUI is a windows tool designed to ease the fileaccess. For users preferring to use the commandline, using TeraTerm or implementing their own Zmodem filemanager we provided a submenu with the available file transfer functions contained in the SQUID firmware.
+
+INSERT PICTURE of FILEMANAGER MENU 
+
 
 #### Zmodem Protocol
 
