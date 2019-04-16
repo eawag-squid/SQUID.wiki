@@ -3,7 +3,7 @@ SQUIDs leaving Eawag are set up such that upon start, the booting software looks
 If a FIRMWARE.BIN file is found on the SD card it reads it and saves it to its program memory. If the FIRMWARE.BIN file is removed or not present on startup the squid will still start and execute the last successfully loaded FIRMWARE.BIN contained in the internal memory.
 Further, two additional config files are needed to facilitate the sensor calibration and a basic way to set the RTC Time of the squid (SENS.CFG and RTC.CFG). A more detailed description for the usage of the individual files is included below.
 
-With the latest contribution (starting at firmware version 5.1) bluetooth support including a filetransfer protocol has been added assumed your SQUID hardware is already equipped with a bluetooth module. For Windows users a tool with a graphical user interface (see SquidZGUI Windows utility) has been developed to simplify the data transfer. 
+With the latest contribution (starting at firmware version 5.1) bluetooth support including a filetransfer protocol has been added - assuming your SQUID hardware is already equipped with a bluetooth module. For Windows users a tool with a graphical user interface (see SquidZGUI Windows utility) has been developed to simplify the data transfer. 
  
 ## Downloading Files from github
 Follow the links in the software directory until you see the file you would like to download. Then click on the filename and the file opens in the integrated editor/viewer. Now check the page. Either you have a "Download" button at the bottom of the page or on the top right, there is a button called "Raw". If there is a "Download" button (should be for *.BIN files) simply click it. If there is not, click the "Raw" button and the file opens fully. Right click anywhere on the page and select "Save as..."
@@ -81,6 +81,7 @@ SQUID version V2 and higher is capable of setting the onboard calibration. This 
 
 The calibration curves are stored in the file SENS.CFG, of which a default calibration (sort of...) can be downloaded [here](https://github.com/eawag-squid/SQUID/tree/master/software/sens.cfg). This file must be present on the SD card for this to work. If the file is not found or contains an error, the SQUID simply records the raw values. To check if SENS.CFG has been read correctly, simply turn on the SQUID for a few measurements points (even if it is not in water) and look at the generated data file. The new header contains the calibration information.
 
+<!---
 For each of the four onboard sensors, the file contains the calibrated slope and intercept.
 
 {"aT"  :"0.0615", "bT"  :"-2.6254",
@@ -90,8 +91,9 @@ For each of the four onboard sensors, the file contains the calibrated slope and
  "aORP":"1.8433",  "bORP":"-1114.29",
 
  "aEC" :"0.1779",  "bEC" :"158.88"}
+-->
 
-Again, the file content follows the JSON format (details [here](https://github.com/eawag-squid/SQUID/wiki/Software#setting-date-and-time)).
+The file content follows the JSON format (details [here](https://github.com/eawag-squid/SQUID/wiki/Software#setting-date-and-time)).
 
 All "aX" parameters are the slopes and the "bX" are the intercepts.
 
