@@ -17,7 +17,17 @@ Turn on the SQUID and make sure it starts measuring - see [Basic Operation](http
 
 Notice: using ice water for a 0°C reference may not work. I cannot guarantee that the sensor will record anything at that temperature. 2°C is probably as low as you may get some signal. Also, too hot is not good aswell. While nothing will get damaged if you boil the living daylights out of the SQUID (side note: tests confirmed the SQUID does not become edible even after prolonged cooking), the temperature signal saturates/reaches the maximum value at around 65°C. So calibration points of about 10°C for the low side and 50°C for the high side are recommended.
 
-Turn off the SQUID and get the data off the MicroSD card. Import the data into your favorite data processing tool (Excel, R, Matlab, Octave...) and calculate your thermometer model.
+Turn off the SQUID and get the data off the MicroSD card. Import the data into your favorite data processing tool (Excel, R, Matlab, Octave...) and calculate your thermometer model. In our case we need to get the slope and intercept for our PT1000 type temperature probe.
+
+Example:
+
+The raw value I read from the temperature sensor is, say, 325. To convert that to °C, we simply compute
+
+T = aT*325 + bT
+
+The determined "aT" and "bT" parameters are the (first order) calibration values. With these, the "real" value is calculated as shown below <!---(on the SQUID hardware immediately after recording the raw data)-->:
+
+T = 0.0625*325 + (-2.6254) = 17.7°C
 
 ## pH and ORP Probes
 Calibrating high-quality pH and ORP probes can already be tricky, let alone the calibration of our "low-cost" devices. Mildly formulated, they have been giving us headaches. A few things however were discovered.
