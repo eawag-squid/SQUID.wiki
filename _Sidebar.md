@@ -26,6 +26,18 @@
     
 3.  [Software](https://github.com/eawag-squid/SQUID/wiki/Software)
 
+    3.1 [Downloading Files from github](https://github.com/eawag-squid/SQUID/wiki/Software#Downloading-Files-from-github)
+
+    3.2 [Updating the Software](https://github.com/eawag-squid/SQUID/wiki/Software#Updating-the-Software)
+
+    3.3 [Setting the Serial Number](https://github.com/eawag-squid/SQUID/wiki/Software#Setting-the-Serial-Number)
+
+    3.4 [Setting Date and Time](https://github.com/eawag-squid/SQUID/wiki/Software#Setting-Date-and-Time)
+
+    3.5 [Setting the Onboard Calibration](https://github.com/eawag-squid/SQUID/wiki/Software#Setting-the-Onboard-Calibration)
+
+    3.6 [SQUID_zGUI Windows Utility](https://github.com/eawag-squid/SQUID/wiki/Software#SQUID_zGUI-Windows-Utility)
+
 4.  [Assembly](https://github.com/eawag-squid/SQUID/wiki/SQUID-Assembly)
 
     4.1 [Window Bonding](https://github.com/eawag-squid/SQUID/wiki/SQUID-Assembly#window-bonding)
