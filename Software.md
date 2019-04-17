@@ -69,6 +69,7 @@ When connected to the SQUID using a terminal program, enter service mode by send
 2: Show Version
 3: Set RTC
 4: Reboot
+5: Calibration menu
 0: Quit
 --------------------------------------------------------
 
@@ -77,9 +78,9 @@ When connected to the SQUID using a terminal program, enter service mode by send
 Choose 3 'Set RTC' and follow the instructions.
 
 ## Setting the Onboard Calibration
-SQUID version V2 and higher is capable of setting the onboard calibration. This means instead of only writing the raw values to the data file, it will also print human readable sensor values for temperature in [°C], pH [pH], ORP [mV], and EC [uS/cm] to the file. At this point, only linear calibration curves of the form Y = aX + b can be set up and temperature compensations for pH, ORP, and EC need to be computed offline.
+SQUID version V2 and higher is capable of setting the onboard calibration. This means instead of only writing the raw values to the data file, it will also print human readable sensor values for temperature in [°C], pH [pH], ORP [mV], and EC [uS/cm] to the file. 
 
-The calibration curves are stored in the file SENS.CFG, of which a default calibration (sort of...) can be downloaded [here](https://github.com/eawag-squid/SQUID/tree/master/software/sens.cfg). This file must be present on the SD card for this to work. If the file is not found or contains an error, the SQUID simply records the raw values. To check if SENS.CFG has been read correctly, simply turn on the SQUID for a few measurements points (even if it is not in water) and look at the generated data file. The new header contains the calibration information.
+The calibration parameters are stored in the file SENS_Vx.CFG, of which a default calibration (sort of...) can be downloaded [here](https://github.com/eawag-squid/SQUID/tree/master/software/sens.cfg). This file must be present on the SD card for this to work and match with the loaded firmware version. E.g. with firmware version V5.1 and configuration file SENS_V5.CFG must be present. If the file is not found or contains an error, the SQUID simply records the raw values. To check if SENS_Vx.CFG has been read correctly, simply turn on the SQUID for a few measurements points (even if it is not in water) and look at the generated data file. The new header contains the calibration information.
 
 <!---
 For each of the four onboard sensors, the file contains the calibrated slope and intercept.
@@ -95,7 +96,43 @@ For each of the four onboard sensors, the file contains the calibrated slope and
 
 The file content follows the JSON format (details [here](https://github.com/eawag-squid/SQUID/wiki/Software#setting-date-and-time)).
 
-The calibration procedures are described in detail in the SQUID Sensors and Calibrations chapter.
+Setting the calibration parameters on the MicroSD card can be done in two different ways. 
+
+### SQUID without Bluetooth and Firmware Versions < 5.1
+The calibration parameters are determined via measurements and must then be edited and saved on the MicroSD card in the file SENS_Vx.CFG. See detailed information for [pH calibration](https://github.com/eawag-squid/SQUID/wiki/SQUID-Sensors-and-Calibrations#calibrating-the-ph-probes) and for [EC calibration](https://github.com/eawag-squid/SQUID/wiki/SQUID-Sensors-and-Calibrations#ec-calibration-procedure-on-squid-hardware).
+
+### SQUID with Bluetooth
+If the SQUID has a Bluetooth interface, calibration is straightforward. Calibration takes place directly via a user menu.
+
+For this you have to establish a connection with a terminal program to the SQUID ([see also instructions here](https://github.com/eawag-squid/SQUID/wiki/SQUID-Bluetooth-Connection)). Enter service mode by sending at least five times '*'.
+```
+------------------------- MENU -------------------------
+1: Start Filemanager
+2: Show Version
+3: Set RTC
+4: Reboot
+5: Calibration menu
+0: Quit
+--------------------------------------------------------
+
+==> Enter numeric option:
+```
+Choose 5 'Calibration menu'.
+
+```
+-------------CALIBRATION MENU -------------------------
+1: pH4 Calibration
+2: pH7 Calibration
+3: pH10 Calibration
+4: EC Calibration
+9: Store data to configuration
+0: Quit
+--------------------------------------------------------
+```
+
+After each calibration step, the new parameters are only stored in the volatile memory. It is therefore important to store these values permanently with the _9: Store data to configuration_ on the MicroSD card.
+
+<!---The calibration procedures are described in detail in the SQUID Sensors and Calibrations chapter.-->
 
 
 
