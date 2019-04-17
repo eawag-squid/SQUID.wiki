@@ -62,8 +62,7 @@ In turn, the pH variation is determined from the difference between the effectiv
 
 For temperature compensation, an application note from HACH is referenced:
 
-_The temperature coefficient of a sample is normally not known. Therefore no table exists correlating sample pH with temperature, as known from pH buffer solutions. That is why no exact temperature compensation can be made with sample measurements. _
-_In order to correct the pH value of a sample to the calibration temperature, the following formula is commonly used in pH meter software._
+_The temperature coefficient of a sample is normally not known. Therefore no table exists correlating sample pH with temperature, as known from pH buffer solutions. That is why no exact temperature compensation can be made with sample measurements. In order to correct the pH value of a sample to the calibration temperature, the following formula is commonly used in pH meter software._
 
 <img src="https://latex.codecogs.com/svg.latex?\Large&space;slope_{\text{Tsample}}=slope_{\text{Tcal}}*\frac{T_{\text{sample}}+273.15}{T_{\text{cal}}+273.15K}"  />
 
