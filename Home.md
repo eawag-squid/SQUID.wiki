@@ -4,7 +4,9 @@ Come here frequently to check for the latest updates. If you have any questions 
 
 Also, on the SQUID MicroSD card you'll find a text file with our full contact information with emails and phone. 
 
-Check out our [Youtube Channel](https://www.youtube.com/channel/UCn2yGLUhYCAnlGuRuJKMwLA?view_as=subscriber) for the latest explanations.
+There is [illustrative video](https://www.youtube.com/watch?v=gpZeSSPoGg0) about the application of the SQUID available.
+
+Check out our [SQUID Youtube Channel](https://www.youtube.com/channel/UCn2yGLUhYCAnlGuRuJKMwLA?view_as=subscriber) for the latest explanations.
 
 
 ![SQUID Logo](https://github.com/eawag-squid/SQUID/blob/master/img/SQUID_Logo.JPG)
