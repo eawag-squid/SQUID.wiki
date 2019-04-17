@@ -127,28 +127,8 @@ this control panel contains a list of all files available on the SQUID SD card, 
 In a first step it's necessary to open a serial port connection to the SQUID device (please make sure that you have followed the instructions [here](https://github.com/eawag-squid/SQUID/wiki/SQUID-Bluetooth-Connection) to pair the SQUID with your computers bluetooth adapter!). Afterwards the available filelist is presented, all buttons are accessible (enabled) and the status output states that the SQUID and tool are ready to transfer files ("SQUID file transfer ready!). After a successful file download (selected or all files) the selected file path containing all the downloaded files is opened.
 
 Remarks:
->If the SPP connection to a SQUID device is opened the SQUID_zGUI tool tries to get the list of available >files on the SQUID SD card. This process can take up to 30 seconds - please be patient.
+>If the SPP connection to a SQUID device is opened the SQUID_zGUI tool tries to get the list of available files on the SQUID SD card. This process can take up to 30 seconds - please be patient.
 
->File downloads can aswell take quite a long time (depending on the number of files and the filesize). As >there is no progress bar the only way to get an indication of the download state is to open the file >explorer on the download file path. 
+>File downloads can aswell take quite a long time (depending on the number of files and the filesize). As there is no progress bar the only way to get an indication of the download state is to open the file explorer on the download file path. 
 
->If an opened connection is not closed properly (e.g. computer is locked without disconnecting the COM port >or closing the SQUID_zGUI) it's necessary to manually disable and reenable the computers bluetooth >connection. This resets the SQUIDS bluetooth module state after approximately 1 minute and it should then >be possible to establish a new connection.
-
-<!---
-## DIY Development
-### SQUID_zGUI PyQt development
-The development of the GUI is based on python using PyQT for the graphical representation. The table below contains the used IDEs and the most important plugins.
-
-two classes and the modem package 
-top class handling the gui and instatiating the zmodem communication class.
-zmodem communication class abstracts the zmodem receive and send functions and manages the SQUID menu and Zmodem menu navigation.
-
-The SQUID_zGUI is a windows tool designed to ease the fileaccess. For users preferring to use the commandline, using TeraTerm or implementing their own Zmodem filemanager we provided a submenu with the available file transfer functions contained in the SQUID firmware.
-
-INSERT PICTURE of FILEMANAGER MENU 
-
-
-#### Zmodem Protocol
-
-### SQUID_zGUI windows deployment and installer creation
-[This link]() leads to the development project.  
--->
+>If an opened connection is not closed properly (e.g. computer is locked without disconnecting the COM port or closing the SQUID_zGUI) it's necessary to manually disable and reenable the computers bluetooth connection. This resets the SQUIDS bluetooth module state after approximately 1 minute and it should then be possible to establish a new connection.
