@@ -84,7 +84,7 @@ During the measurement loop, a small menu can be called up at any time. For this
 Menu item 1 changes to ZModem mode. The HELP command enables this menu to be displayed at any time. The DIR and DEL commands can also be executed with the terminal program. With EXIT you leave the menu. Sending and receiving files are only possible with software that supports the ZModem protocol.
 Menu item 2 shows the current firmware version and the serial number. Menu item 3 can be used to reset the real-time clock in the SQUID.
 
-With 0 you return to the Messloop.
+With 0 you return to the measurement loop.
 
 If you want to make sure that a new file is created after leaving the menu, then you have to solve this via menu item 4 (Reboot).
 
