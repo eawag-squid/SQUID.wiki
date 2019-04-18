@@ -44,6 +44,21 @@ To set your serial number proceed as follows: (capital letters do matter!)
 8. Start the SQUID, it should start executing the previous software
 
 ## Setting Date and Time
+### SQUID with Bluetooth
+When connected to the SQUID using a terminal program, enter service mode by sending at least five times '*'. An menu will appear 
+```
+------------------------- MENU -------------------------
+1: Start Filemanager
+2: Show Version
+3: Set date and time (RTC)
+4: Reboot and start new data file
+5: Sensor calibration menu
+0: Quit
+--------------------------------------------------------
+
+==> Enter numeric option:
+```
+Choose 3 'Set RTC' and follow the instructions.
 ### SQUID without Bluetooth and Firmware Versions < 5.1
 SQUID version V2 and higher is capable of setting the date and time of the onboard realtime clock. To set the RTC, proceed as follows:
 
@@ -61,21 +76,7 @@ SQUID version V2 and higher is capable of setting the date and time of the onboa
 
 6. The "GO" flag inside the RTC.CFG is reset after one pass. Otherwise it would keep setting the time over again with each start. Simply set the "GO" flag to "1" if you would like to make another change to the RTC.
 
-### SQUID with Bluetooth
-When connected to the SQUID using a terminal program, enter service mode by sending at least five times '*'. An menu will appear 
-```
-------------------------- MENU -------------------------
-1: Start Filemanager
-2: Show Version
-3: Set date and time (RTC)
-4: Reboot and start new data file
-5: Sensor calibration menu
-0: Quit
---------------------------------------------------------
 
-==> Enter numeric option:
-```
-Choose 3 'Set RTC' and follow the instructions.
 
 ## Setting the Onboard Calibration
 SQUID version V2 and higher is capable of setting the onboard calibration. This means instead of only writing the raw values to the data file, it will also print human readable sensor values for temperature in [°C], pH [pH], ORP [mV], and EC [uS/cm] to the file. 
@@ -86,11 +87,10 @@ The file content follows the JSON format (details [here](https://github.com/eawa
 
 Setting the calibration parameters on the MicroSD card can be done in two different ways. 
 
-### SQUID without Bluetooth and Firmware Versions < 5.1
-The calibration parameters are determined via measurements and must then be edited and saved on the MicroSD card in the file SENS_Vx.CFG. See detailed information for [pH calibration](https://github.com/eawag-squid/SQUID/wiki/SQUID-Sensors-and-Calibrations#calibrating-the-ph-probes) and for [EC calibration](https://github.com/eawag-squid/SQUID/wiki/SQUID-Sensors-and-Calibrations#ec-calibration-procedure-on-squid-hardware).
-
 ### SQUID with Bluetooth
-If the SQUID has a Bluetooth interface, calibration is straightforward. Calibration takes place directly via a user menu.
+If the SQUID has a Bluetooth interface, calibration is straightforward. Calibration takes place directly via a user menu. For the process standard calibration solutions are required:
+* Technical pH buffering solutions for pH 4.00, pH 7.00 and pH 10.00
+* Conductivity Standard Solution, 1413 µS/cm at 25°C
 
 For this you have to establish a connection with a terminal program to the SQUID ([see also instructions here](https://github.com/eawag-squid/SQUID/wiki/SQUID-Bluetooth-Connection)). Enter service mode by sending at least five times '*'.
 ```
@@ -119,6 +119,10 @@ Choose 5 'Calibration menu'.
 ```
 
 After each calibration step, the new parameters are only stored in the volatile memory. It is therefore important to store these values permanently with the _9: Store data to configuration_ on the MicroSD card.
+
+### SQUID without Bluetooth and Firmware Versions < 5.1
+The calibration parameters are determined via measurements and must then be edited and saved on the MicroSD card in the file SENS_Vx.CFG. See detailed information for [pH calibration](https://github.com/eawag-squid/SQUID/wiki/SQUID-Sensors-and-Calibrations#calibrating-the-ph-probes) and for [EC calibration](https://github.com/eawag-squid/SQUID/wiki/SQUID-Sensors-and-Calibrations#ec-calibration-procedure-on-squid-hardware).
+
 
 <!---The calibration procedures are described in detail in the SQUID Sensors and Calibrations chapter.-->
 
