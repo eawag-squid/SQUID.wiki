@@ -36,7 +36,7 @@
 
     3.5 [Setting the Onboard Calibration](https://github.com/eawag-squid/SQUID/wiki/Software#Setting-the-Onboard-Calibration)
 
-    3.6 [SQUID_zGUI Windows Utility](https://github.com/eawag-squid/SQUID/wiki/Software#SQUID_zGUI-Windows-Utility)
+    3.6 [Download files (SQUID_zGUI Utility)](https://github.com/eawag-squid/SQUID/wiki/Software#Download-files-(SQUID_zGUI-Utility))
 
 4.  [Assembly](https://github.com/eawag-squid/SQUID/wiki/SQUID-Assembly)
 
