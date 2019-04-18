@@ -32,13 +32,11 @@ As soon as the connection is established, the green LED on the modem is ON.
 
 ![SQUID waiting for connection](https://github.com/eawag-squid/SQUID/blob/master/img/BT_blinking_green.jpg)
 
-6. To download files from the MicroSD card, an additional software is required.
-
-As soon as the connection is established, you will see the following output
+You will see the following output
 
 ```
 ***************  SQUID ***************
-Serial Number: 17-024
+Serial Number: 17-022
 Software Version: 5.1
 
 **************************************
@@ -111,6 +109,8 @@ Menu item 2 shows the current firmware version and the serial number. Menu item 
 With 0 you return to the measurement loop.
 
 If you want to make sure that a new file is created after leaving the menu, then you have to solve this via menu item 4 (Reboot).
+
+6. To download files from the MicroSD card, an additional software is required.
 
 ### Know Issues with Bluetooth
 
