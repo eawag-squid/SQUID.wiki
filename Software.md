@@ -136,9 +136,9 @@ After each calibration step, the new parameters are only stored in the volatile 
 
 
 
-## SQUID_zGUI Windows Utility
+## Download files (SQUID_zGUI Utility)
 ### Installing
-There are two ways to install the SQUID_zGUI tool on your computer:
+There are two ways to install the SQUID_zGUI tool on your windows pc:
  - use NSIS Windows installer (download [here](https://github.com/eawag-squid/Squid_zGUI/blob/master/deployment/Squid_zGUISetup.exe))
  - download and unzip the zipped SQUID_zGUI Folder structure [here](https://github.com/eawag-squid/Squid_zGUI/blob/master/deployment/Squid_zGUI.zip)
 
