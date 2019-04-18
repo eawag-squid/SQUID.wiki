@@ -90,7 +90,7 @@ Setting the calibration parameters on the MicroSD card can be done in two differ
 ### SQUID with Bluetooth
 If the SQUID has a Bluetooth interface, calibration is straightforward. Calibration takes place directly via a user menu. For the process standard calibration solutions are required:
 * Technical pH buffering solutions for pH 4.00, pH 7.00 and pH 10.00
-* Conductivity Standard Solution, 1413 µS/cm at 25°C
+* Conductivity standard solution 1413 µS/cm at 25°C
 
 For this you have to establish a connection with a terminal program to the SQUID ([see also instructions here](https://github.com/eawag-squid/SQUID/wiki/SQUID-Bluetooth-Connection)). Enter service mode by sending at least five times '*'.
 ```
