@@ -1,17 +1,40 @@
 With the latest hardware and software version, the SQUID can be reached wirelessly via a Bluetooth modem.
 The Bluetooth modem on the SQUID works in the Serial Port Profile (SPP) and is supported by the common OS drivers. The baud rate on the virtual COM port is **57600 Baud**.
-With a usual terminal program ([Putty](https://putty.org/), [Tera Term](https://ttssh2.osdn.jp/index.html.en), [Hterm](http://www.der-hammer.info/terminal/), etc) , the current debug output stream can be viewed. It also allows to set the SQUID in a ZModem mode and thereby write bidirectional files directly from and to the SD card.
+With a usual terminal program ([PuTTY](https://putty.org/), [Tera Term](https://ttssh2.osdn.jp/index.html.en), [Hterm](http://www.der-hammer.info/terminal/), etc) , the current debug output stream can be viewed. It also allows to set the SQUID in a ZModem mode and thereby write bidirectional files directly from and to the SD card.
 Another feature is a simple user menu that allows the RTC to be set or a reboot to be triggered.
-The SQUID, like other devices (mobile phone), is paired with the PC. 
-Unter Windows, the available SQUIDS should be visible in the Device Manager:
+
+## Prerequisites
+* If your computer does not have a built in Bluetooth radio, install one e.g. [Bluetooth USB dongle](https://en.wikipedia.org/wiki/Bluetooth).
+* Install a terminal program e.g. [PuTTY](https://putty.org/), [Tera Term](https://ttssh2.osdn.jp/index.html.en), [Hterm](http://www.der-hammer.info/terminal/), etc
+* To download files from the SQUID an additional software is required. Download and install the [SQUID zGUI Tool](https://github.com/eawag-squid/SQUID/wiki/Software#squid_zgui-windows-utility).
+
+## Establishing Bluetooth Connection
+The SQUID, like other devices (e.g. mobile phone), is paired with the PC. 
+1. Switch on the SQUID. A red blinking LED is normal and indicates that the modem is waiting for a connection
+
+![SQUID waiting for connection](https://github.com/eawag-squid/SQUID/blob/master/img/BT_blinking_red.jpg)
+
+2. From your computer you must scan for new Bluetooth devices. See also here: [Connect a Bluetooth device in Windows](https://support.microsoft.com/en-sg/help/15290/windows-connect-bluetooth-device). The SQUID appears with its serial number.
+3. When you select the new Bluetooth Device a Window appear asking for a Code: Confirm with **_Yes_**
+4. Wait until new drivers are installed. This may take several minutes depending on your operating system. In Windows, the available SQUIDS should be visible in the Device Manager:
 
 ![BT Device Manager](https://github.com/eawag-squid/SQUID/blob/master/img/BT_devmgr_1.jpg)
 
-There will be added two “Standard Serial over Bluetooth link (COMx)”. 
+There will two “Standard Serial over Bluetooth link (COMx)” be added . 
 
 ![BT COM Ports](https://github.com/eawag-squid/SQUID/blob/master/img/BT_comports.jpg)
 
-Check with a terminal program which of the COM ports is the active one. As soon as the connection is established, you will see the following output
+5. Check with a terminal program which of the COM ports is the active one. Start your favorite terminal program and connect to the COM port and set Baudrate to 57600.
+
+![Example PuTTY](https://github.com/eawag-squid/SQUID/blob/master/img/putty_configuration.png)
+
+As soon as the connection is established, the green LED on the modem is ON.
+
+![SQUID waiting for connection](https://github.com/eawag-squid/SQUID/blob/master/img/BT_blinking_green.jpg)
+
+6. To download files from the MicroSD card, an additional software is required.
+
+As soon as the connection is established, you will see the following output
 
 ```
 ***************  SQUID ***************
