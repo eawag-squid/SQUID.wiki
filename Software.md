@@ -67,9 +67,9 @@ When connected to the SQUID using a terminal program, enter service mode by send
 ------------------------- MENU -------------------------
 1: Start Filemanager
 2: Show Version
-3: Set RTC
-4: Reboot
-5: Calibration menu
+3: Set date and time (RTC)
+4: Reboot and start new data file
+5: Sensor calibration menu
 0: Quit
 --------------------------------------------------------
 
@@ -81,18 +81,6 @@ Choose 3 'Set RTC' and follow the instructions.
 SQUID version V2 and higher is capable of setting the onboard calibration. This means instead of only writing the raw values to the data file, it will also print human readable sensor values for temperature in [°C], pH [pH], ORP [mV], and EC [uS/cm] to the file. 
 
 The calibration parameters are stored in the file SENS_Vx.CFG, of which a default calibration (sort of...) can be downloaded [here](https://github.com/eawag-squid/SQUID/tree/master/software/sens.cfg). This file must be present on the SD card for this to work and match with the loaded firmware version. E.g. with firmware version V5.1 and configuration file SENS_V5.CFG must be present. If the file is not found or contains an error, the SQUID simply records the raw values. To check if SENS_Vx.CFG has been read correctly, simply turn on the SQUID for a few measurements points (even if it is not in water) and look at the generated data file. The new header contains the calibration information.
-
-<!---
-For each of the four onboard sensors, the file contains the calibrated slope and intercept.
-
-{"aT"  :"0.0615", "bT"  :"-2.6254",
-
- "apH" :"-0.0181",  "bpH" :"15.455",
-
- "aORP":"1.8433",  "bORP":"-1114.29",
-
- "aEC" :"0.1779",  "bEC" :"158.88"}
--->
 
 The file content follows the JSON format (details [here](https://github.com/eawag-squid/SQUID/wiki/Software#setting-date-and-time)).
 
@@ -109,9 +97,9 @@ For this you have to establish a connection with a terminal program to the SQUID
 ------------------------- MENU -------------------------
 1: Start Filemanager
 2: Show Version
-3: Set RTC
-4: Reboot
-5: Calibration menu
+3: Set date and time (RTC)
+4: Reboot and start new data file
+5: Sensor calibration menu
 0: Quit
 --------------------------------------------------------
 
