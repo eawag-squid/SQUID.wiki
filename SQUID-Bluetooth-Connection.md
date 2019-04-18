@@ -76,6 +76,7 @@ During the measurement loop, a small menu can be called up at any time. For this
 2: Show Version
 3: Set RTC
 4: Reboot
+5: Calibration
 0: Quit
 --------------------------------------------------------
 
