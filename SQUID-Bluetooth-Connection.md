@@ -38,16 +38,17 @@ You will see the following output
 ***************  SQUID ***************
 Serial Number: 17-022
 Software Version: 5.1
+Build date and time: Apr 18 2019 09:42:29
 
 **************************************
 Initializing LED/Buzzer...  DONE.
 Checking battery...  DONE.
 Initializing SD card...  DONE.
 Initializing RTC...  DONE.
-  Current time: 2019-04-09 15:12:10
-Reading RTC configuration...
+  Current time: 2019-04-18 08:59:07
+Reading RTC configuration... 
   Reading... RTC.CFG OK.
-  Parsing RTC config file...
+  Parsing RTC config file... 
   Year... 19
   Month ... 1
   Day ... 30
@@ -58,36 +59,37 @@ Reading RTC configuration...
   No change to RTC
  DONE.
 Setting SQUID default config... DONE.
-Reading the SQUID config file...   SENS_V5.CFG found.
-                                                      Settings & Calibrations:
+Reading the SQUID config file...   SENS_V5.CFG found. 
+Settings & Calibrations:
   pH enabled: 1  pH delay (ms): 0
   EC enabled: 1
   ORP enabled: 1
   ORP delay (ms): 0
   Cycle Time (s): 5
-  Temp: aT: 0.08, bT: -0.26
-  pH: pHref4: 4.00, pHref7: 7.00, pHref10: 10.00, pHcal4: 0.17, pHcal7: 0.00, pHcal10: -0.17, pHcalT: 25.00
-  ORP: orpcalNeg220mV: -0.22, orpcal0: 0.00, orpcalPos220mV: 0.22, orpcalT: 25.00
-  EC: ecCalRef: 0.00, ecCalRawValue: 550.00, ecCalT: 25.00, ecCalTalpha: 2.00
+  Temp: aT: 0.075, bT: 0.014
+  pH: pHref4: 4.00, pHref7: 7.00, pHref10: 10.00, pHcal4: 0.174, pHcal7: 0.000, pHcal10: -0.174, pHcalT: 25.00
+  ORP: orpcalNeg220mV: -0.220, orpcal0: 0.000, orpcalPos220mV: 0.220, orpcalT: 25.00
+  EC: ecCalRef: 0.0014130, ecCalRawValue: 570.00, ecCalT: 25.00, ecCalTalpha: 2.00
 DONE.
+Creating valid data file name... OK. File name: data0006.txt
+Initializing the data file... OK. Software version written: 5.1
+Initializing T... OK. 
+Initializing pH... OK. 
+Initializing ORP... OK. 
+Initializing EC... OK.
 
 ------------------------- MENU -------------------------
 1: Start Filemanager
 2: Show Version
-3: Set RTC
-4: Reboot
+3: Set date and time (RTC)
+4: Reboot and start new data file
+5: Sensor calibration menu
 0: Quit
 --------------------------------------------------------
 
 ==> Enter numeric option:
-Creating valid data file name... OK. File name: data0008.txt
-Initializing the data file... OK. Software version written: 5.1
-Initializing T... OK.
-Initializing pH... OK.
-Initializing ORP... OK.
-Initializing EC... OK.
 Time, Traw, pHraw, ORPraw, EC_Rraw, EC_Iraw, T, pH, ORP, EC
-"Time": "2019-04-09 15:12:15" , "Traw": 371 , "T": 27.64 , "pHraw": 24035 , "pHmV": 0.0895 …
+"Time": "2019-04-18 08:59:12" , "Traw": 334 , "T": 24.96 , "pHraw": 16942 , "pHmV": 0.000214 , ......
 ```
 During the measurement loop, a small menu can be called up at any time. For this must be sent at least five * (*****).
 
@@ -95,9 +97,9 @@ During the measurement loop, a small menu can be called up at any time. For this
 ------------------------- MENU -------------------------
 1: Start Filemanager
 2: Show Version
-3: Set RTC
-4: Reboot
-5: Calibration
+3: Set date and time (RTC)
+4: Reboot and start new data file
+5: Sensor calibration menu
 0: Quit
 --------------------------------------------------------
 
