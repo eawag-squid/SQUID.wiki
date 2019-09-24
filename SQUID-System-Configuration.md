@@ -31,4 +31,4 @@ The buzzer can be disabled e.g. to optimize energy consumption
 The LED flashing can be disabled e.g. to optimize energy consumption
 
 #4: Sampling delay
-Measurement values are sampled multiple times and the median value is evaluated. 
+Measurement values are sampled multiple times and the median value is evaluated. To be less sensitive to external interference, the default sampling interval is set to 20ms. Multi-scanning therefore increases the total measuring time and therefore the shortest loop time can not be achieved. For a loop duration of 1s, the sampling delay must therefore be set to 0.
