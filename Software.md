@@ -53,6 +53,7 @@ When connected to the SQUID using a terminal program, enter service mode by send
 3: Set date and time (RTC)
 4: Reboot and start new data file
 5: Sensor calibration menu
+6: System configuration
 0: Quit
 --------------------------------------------------------
 
@@ -100,6 +101,7 @@ For this you have to establish a connection with a terminal program to the SQUID
 3: Set date and time (RTC)
 4: Reboot and start new data file
 5: Sensor calibration menu
+6: System configuration
 0: Quit
 --------------------------------------------------------
 
