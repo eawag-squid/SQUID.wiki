@@ -37,15 +37,15 @@ You will see the following output
 ```
 ***************  SQUID ***************
 Serial Number: 17-022
-Software Version: 5.1
-Build date and time: Apr 18 2019 09:42:29
+Software Version: 5.2
+Build date and time: Sep  2 2019 15:59:19
 
 **************************************
 Initializing LED/Buzzer...  DONE.
 Checking battery...  DONE.
 Initializing SD card...  DONE.
 Initializing RTC...  DONE.
-  Current time: 2019-04-18 08:59:07
+  Current time: 2019-09-14 13:54:54
 Reading RTC configuration... 
   Reading... RTC.CFG OK.
   Parsing RTC config file... 
@@ -65,14 +65,14 @@ Settings & Calibrations:
   EC enabled: 1
   ORP enabled: 1
   ORP delay (ms): 0
-  Cycle Time (s): 5
-  Temp: aT: 0.075, bT: 0.014
+  Cycle Time (s): 2
+  Temp: aT: 0.075, bT: -0.075
   pH: pHref4: 4.00, pHref7: 7.00, pHref10: 10.00, pHcal4: 0.174, pHcal7: 0.000, pHcal10: -0.174, pHcalT: 25.00
   ORP: orpcalNeg220mV: -0.220, orpcal0: 0.000, orpcalPos220mV: 0.220, orpcalT: 25.00
-  EC: ecCalRef: 0.0014130, ecCalRawValue: 570.00, ecCalT: 25.00, ecCalTalpha: 2.00
+  EC: ecCalRef: 0.0014130, ecCalRawValue: 550.00, ecCalT: 25.00, ecCalTalpha: 2.00
 DONE.
-Creating valid data file name... OK. File name: data0006.txt
-Initializing the data file... OK. Software version written: 5.1
+Creating valid data file name... OK. File name: data0051.txt
+Initializing the data file... OK. Software version written: 5.2
 Initializing T... OK. 
 Initializing pH... OK. 
 Initializing ORP... OK. 
@@ -84,12 +84,14 @@ Initializing EC... OK.
 3: Set date and time (RTC)
 4: Reboot and start new data file
 5: Sensor calibration menu
+6: System configuration
 0: Quit
 --------------------------------------------------------
 
 ==> Enter numeric option:
 Time, Traw, pHraw, ORPraw, EC_Rraw, EC_Iraw, T, pH, ORP, EC
-"Time": "2019-04-18 08:59:12" , "Traw": 334 , "T": 24.96 , "pHraw": 16942 , "pHmV": 0.000214 , ......
+"Time": "2019-09-14 13:54:59" , "Traw": 327 , "T": 24.55 , "pHraw": 20207 , "pHmV": 0.041641 , "pH": 6.280954 , "ORPraw": 13768 , "orpmV": 0.188603 , "orp": 0.19 , "ECraw": [65953.0312500, 849413.2500000] , "ec": 0.0000119 , "VBat": "4.06
+"Time": "2019-09-14 13:55:03" , "Traw": 328 , "T": 24.62 , "pHraw": 20251 , "pHmV": 0.042196 , "pH": 6.271572 , "ORPraw": 13765 , "orpmV": 0.188779 , "orp": 0.19 , "ECraw": [-632786.4375000, 316352.7812500] , "ec": -0.0000012 , "VBat": "4.07
 ```
 During the measurement loop, a small menu can be called up at any time. For this must be sent at least five * (*****).
 
