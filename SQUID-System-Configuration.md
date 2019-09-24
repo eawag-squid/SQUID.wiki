@@ -1,4 +1,4 @@
-````
+
 With firmware version 5.2 a new menu was introduced.
 ------------------------- MENU -------------------------
 1: Start Filemanager
