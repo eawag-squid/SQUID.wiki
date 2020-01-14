@@ -123,3 +123,4 @@ When an USB to Bluetooth dongle is disconnected and connected to a different USB
 If that happens, check for hidden devices in Windows Device Manager and uninstall the doubled Generic Bluetooth Radio.
 
 
+
