@@ -26,7 +26,7 @@ To open and close the SQUID, turn it on its head such that the sensors point up.
 ### Turning it on and off
 The latest generation of SQUIDs have a built-in magnetic switch. It is located close to the upper window. You can turn on the SQUID by bringing a strong magnet close to the window area. The SQUID can not be switched off with a magnet, you can connect via Bluetooth and switch it off from the user menue or open the SQUID and push the OFF button.
 
-![MagneticOnSwitch](https://github.com/eawag-squid/SQUID/blob/master/img/squid_with_carrier_board_v6.JPG)
+![MagneticOnSwitch](https://github.com/eawag-squid/SQUID/blob/master/img/squid_with_carrier_board_v6.jpg)
 
 Former versions: On the left side of the board stack you will find a small switch that says "on". Just flip it.
 
