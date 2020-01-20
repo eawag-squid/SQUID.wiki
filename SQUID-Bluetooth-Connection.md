@@ -30,7 +30,7 @@ There will two “Standard Serial over Bluetooth link (COMx)” be added .
 
 As soon as the connection is established, the green LED on the modem is ON.
 
-![SQUID waiting for connection](https://github.com/eawag-squid/SQUID/blob/master/img/BT_blinking_green.jpg)
+![SQUID waiting for connection](https://github.com/eawag-squid/SQUID/blob/master/img/squid_with_ecboard_v3_connected.jpg)
 
 You will see the following output
 
