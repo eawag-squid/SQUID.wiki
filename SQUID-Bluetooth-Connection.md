@@ -36,16 +36,23 @@ You will see the following output
 
 ```
 ***************  SQUID ***************
+Serial Number: 17-019
+Software Version: 5.3
+Build date and time: Jan  9 2020 14:11:22
+
+**************************************
+Initializing LED/Buzzer...  
+***************  SQUID ***************
 Serial Number: 17-022
-Software Version: 5.2
-Build date and time: Sep  2 2019 15:59:19
+Software Version: 5.3
+Build date and time: Jan  9 2020 14:11:22
 
 **************************************
 Initializing LED/Buzzer...  DONE.
 Checking battery...  DONE.
 Initializing SD card...  DONE.
 Initializing RTC...  DONE.
-  Current time: 2019-09-14 13:54:54
+  Current time: 2020-01-13 07:49:44
 Reading RTC configuration... 
   Reading... RTC.CFG OK.
   Parsing RTC config file... 
@@ -65,14 +72,14 @@ Settings & Calibrations:
   EC enabled: 1
   ORP enabled: 1
   ORP delay (ms): 0
-  Cycle Time (s): 2
+  Cycle Time (s): 5
   Temp: aT: 0.075, bT: -0.075
-  pH: pHref4: 4.00, pHref7: 7.00, pHref10: 10.00, pHcal4: 0.174, pHcal7: 0.000, pHcal10: -0.174, pHcalT: 25.00
+  pH: pHref4: 4.00, pHref7: 7.00, pHref10: 10.00, pHcal4: 0.174, pHcal7: 0.015, pHcal10: -0.174, pHcalT: 20.41
   ORP: orpcalNeg220mV: -0.220, orpcal0: 0.000, orpcalPos220mV: 0.220, orpcalT: 25.00
-  EC: ecCalRef: 0.0014130, ecCalRawValue: 550.00, ecCalT: 25.00, ecCalTalpha: 2.00
+  EC: ecCalRef: 0.0014130, ecCalRawValue: 550.00, ecCalT: 0.00, ecCalTalpha: 0.00
 DONE.
-Creating valid data file name... OK. File name: data0051.txt
-Initializing the data file... OK. Software version written: 5.2
+Creating valid data file name... OK. File name: data0008.txt
+Initializing the data file... OK. Software version written: 5.3
 Initializing T... OK. 
 Initializing pH... OK. 
 Initializing ORP... OK. 
@@ -80,18 +87,22 @@ Initializing EC... OK.
 
 ------------------------- MENU -------------------------
 1: Start Filemanager
-2: Show Version
+2: Show version
 3: Set date and time (RTC)
 4: Reboot and start new data file
 5: Sensor calibration menu
 6: System configuration
+9: Stop and power off
 0: Quit
 --------------------------------------------------------
 
 ==> Enter numeric option:
 Time, Traw, pHraw, ORPraw, EC_Rraw, EC_Iraw, T, pH, ORP, EC
-"Time": "2019-09-14 13:54:59" , "Traw": 327 , "T": 24.55 , "pHraw": 20207 , "pHmV": 0.041641 , "pH": 6.280954 , "ORPraw": 13768 , "orpmV": 0.188603 , "orp": 0.19 , "ECraw": [65953.0312500, 849413.2500000] , "ec": 0.0000119 , "VBat": "4.06
-"Time": "2019-09-14 13:55:03" , "Traw": 328 , "T": 24.62 , "pHraw": 20251 , "pHmV": 0.042196 , "pH": 6.271572 , "ORPraw": 13765 , "orpmV": 0.188779 , "orp": 0.19 , "ECraw": [-632786.4375000, 316352.7812500] , "ec": -0.0000012 , "VBat": "4.07
+"Time": "2020-01-13 07:49:49" , "Traw": 290 , "T": 21.76 , "pHraw": 18781 , "pHmV": 0.023402 , "pH": 6.849886 , "ORPraw": 14147 , "orpmV": 0.163373 , "orp": 0.16 , "ECraw": [474529.0625000, 949179.8125000] , "ec": 0.0000016 , "VBat": "3.96
+"Time": "2020-01-13 07:49:56" , "Traw": 290 , "T": 21.76 , "pHraw": 18757 , "pHmV": 0.023100 , "pH": 6.855578 , "ORPraw": 14143 , "orpmV": 0.163609 , "orp": 0.16 , "ECraw": [676197.1875000, 1371720.0000000] , "ec": 0.0000011 , "VBat": "3.94
+"Time": "2020-01-13 07:50:01" , "Traw": 291 , "T": 21.84 , "pHraw": 18789 , "pHmV": 0.023503 , "pH": 6.848028 , "ORPraw": 14129 , "orpmV": 0.164432 , "orp": 0.16 , "ECraw": [676197.1875000, 1371720.0000000] , "ec": 0.0000011 , "VBat": "3.97
+"Time": "2020-01-13 07:50:06" , "Traw": 291 , "T": 21.84 , "pHraw": 18836 , "pHmV": 0.024095 , "pH": 6.836886 , "ORPraw": 14142 , "orpmV": 0.163520 , "orp": 0.16 , "ECraw": [197061.5156250, 1437407.1250000] , "ec": 0.0000039 , "VBat": "3.95
+
 ```
 During the measurement loop, a small menu can be called up at any time. For this must be sent at least five * (*****).
 
