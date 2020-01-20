@@ -12,7 +12,7 @@ Another feature is a simple user menu that allows the RTC to be set or a reboot 
 The SQUID, like other devices (e.g. mobile phone), is paired with the PC. 
 1. Switch on the SQUID. A red blinking LED is normal and indicates that the modem is waiting for a connection
 
-![SQUID waiting for connection](https://github.com/eawag-squid/SQUID/blob/master/img/BT_blinking_red.jpg)
+![SQUID waiting for connection](https://github.com/eawag-squid/SQUID/blob/master/img/squid_with_ecboard_v3.jpg)
 
 2. From your computer you must scan for new Bluetooth devices. See also here: [Connect a Bluetooth device in Windows](https://support.microsoft.com/en-sg/help/15290/windows-connect-bluetooth-device). The SQUID appears with its serial number.
 3. When you select the new Bluetooth Device a Window appear asking for a Code: Confirm with **_Yes_**
