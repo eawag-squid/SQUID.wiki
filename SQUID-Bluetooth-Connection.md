@@ -126,5 +126,8 @@ We observed issues with standard Windows10 Bluetooth driver software.
 When an USB to Bluetooth dongle is disconnected and connected to a different USB port on your computer, all virtual COM ports are reassigned. This leads to problems that the according COM port is blocked by a hidden “Standard Serial over Bluetooth link (COMx)”!
 If that happens, check for hidden devices in Windows Device Manager and uninstall the doubled Generic Bluetooth Radio.
 
+### Programming the Bluetooth module
 
+When you build your own SQUID (or assembly and operate the boards for the very first time) it is necessary to program the bluetooth module. The firmware will do that for you and set the according name (e.g. SQUID 17-022). It is required that you have programmed the serial number to the SQUID before (see...). Now put a jumper to the pin header as shown in the figure below and reset the SQUID by pressing the reset button. The LED close to the Bluetooth module starts blinking very fast. After a couple of seconds and as soon as the programming has finished the LED close to the Bluetooth module will blink slowly.
 
+![SQUID waiting for connection](https://github.com/eawag-squid/SQUID/blob/master/img/reconfigure_bluetooth_module.jpg)
