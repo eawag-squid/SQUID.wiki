@@ -36,13 +36,6 @@ You will see the following output
 
 ```
 ***************  SQUID ***************
-Serial Number: 17-019
-Software Version: 5.3
-Build date and time: Jan  9 2020 14:11:22
-
-**************************************
-Initializing LED/Buzzer...  
-***************  SQUID ***************
 Serial Number: 17-022
 Software Version: 5.3
 Build date and time: Jan  9 2020 14:11:22
