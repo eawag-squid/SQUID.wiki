@@ -41,7 +41,7 @@ Insert  the MicroSD card into the provided SD-Card reader and insert it into a U
 
 When you are done with the card, gently put it back into the card holder and push all the way until you hear the click.
 
-The new version has a Bluetooth radio interface. The data files can be read out via this interface without the SQUID having to be switched off, opened and the MicroSD card has to be removed. Please note the separate instructions (follow soon).
+The new version has a Bluetooth radio interface. The data files can be read out via this interface without the SQUID having to be switched off, opened and the MicroSD card has to be removed. Please note the separate instructions ([SQUID zGUI Tool](https://github.com/eawag-squid/SQUID/wiki/Software#squid_zgui-windows-utility)).
 
 ## Charging the Battery
 Opposite the "ON" Switch is a plug for a USB-Mini Connector. Use the supplied USB cable and plug the SQUID into any USB outlet. The red LED in the vicinity of the plug lights up, indicating the battery is charging. 
