@@ -54,6 +54,7 @@ When connected to the SQUID using a terminal program, enter service mode by send
 4: Reboot and start new data file
 5: Sensor calibration menu
 6: System configuration
+9: Stop and power off
 0: Quit
 --------------------------------------------------------
 
@@ -102,6 +103,7 @@ For this you have to establish a connection with a terminal program to the SQUID
 4: Reboot and start new data file
 5: Sensor calibration menu
 6: System configuration
+9: Stop and power off
 0: Quit
 --------------------------------------------------------
 
