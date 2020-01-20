@@ -16,7 +16,7 @@ Make sure you turn on "Show file extensions" in Windows Explorer. If you do not 
 
 
 ## Updating the Software
-To update the software, download the [Latest Version](https://github.com/eawag-squid/SQUID/tree/master/software/mainprograms). The software versions are simply numbered in increments. No fancy software numbering scheme here. Then proceed as follows (capital letters do matter):
+To update the software, download the [Latest Version](https://github.com/eawag-squid/SQUID/tree/master/software/binaries). The software versions are simply numbered in increments. No fancy software numbering scheme here. Then proceed as follows (capital letters do matter):
 
 1. Remove FIRMWARE.BIN from the SD Card of your SQUID.
 2. Copy the new firmware, for example FIRMWARE_SQUID_V5.BIN, to the SD card.
