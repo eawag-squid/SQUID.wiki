@@ -24,13 +24,13 @@ To update the software, download the [Latest Version](https://github.com/eawag-s
 4. Put the SD card back into the SQUID
 5. Start the SQUID
 
-If you want to use software SQUID V2 or higher, a serial number must be programmed. SQUIDs leaving Eawag are preprpgrammed and no action is necessary. If one is building his own unit check here for programming: [Set the Serial Number](https://github.com/eawag-squid/SQUID/wiki/Software#setting-the-serial-number).
+For proper operation, a serial number must be programmed. SQUIDs leaving Eawag are preprogrammed and no action is necessary. If one is building his own unit check here for programming: [Set the Serial Number](https://github.com/eawag-squid/SQUID/wiki/Software#setting-the-serial-number).
 
-Note: If you use SQUID V2 or higher you may use RTC.CFG to set the [Date and Time](https://github.com/eawag-squid/SQUID/wiki/Software#setting-date-and-time) and SENS_Vx.CFG to set your onboard calibrations.  
+You may use RTC.CFG to set the [Date and Time](https://github.com/eawag-squid/SQUID/wiki/Software#setting-date-and-time) and SENS_Vx.CFG to set your onboard calibrations.  
 
 
 ## Setting the Serial Number
-SQUIDs leaving Eawag are preproprammed and no action is necessary. If you want to use software SQUID V2 or higher, a serial number must be programmed.  If one is building his own unit check here for programming: the respective FIRMWARE.BIN to do that can be downloaded here: [SerialNumbers](https://github.com/eawag-squid/SQUID/tree/master/software/serialnumber).
+For proper operation, a serial number must be programmed into the SQUID EEPROM memory. SQUIDs leaving Eawag are preprogrammed and no action is necessary. If one is building his own unit check here for programming: the respective FIRMWARE.BIN to do that can be downloaded here: [SerialNumbers](https://github.com/eawag-squid/SQUID/tree/master/software/serialnumber).
 
 To set your serial number proceed as follows: (capital letters do matter!)
 1. Change the name of FIRMWARE.BIN on the SD card of your SQUID to FIRMWARE.BIN.BACKUP or something you like
