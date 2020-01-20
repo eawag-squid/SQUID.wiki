@@ -7,6 +7,7 @@ With firmware version 5.2 a new menu point **6: System configuration** was intro
 4: Reboot and start new data file
 5: Sensor calibration menu
 6: System configuration
+9: Stop and power off
 0: Quit
 --------------------------------------------------------
 ````
