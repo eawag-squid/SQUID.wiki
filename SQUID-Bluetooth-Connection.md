@@ -24,7 +24,7 @@ There will two “Standard Serial over Bluetooth link (COMx)” be added .
 
 ![BT COM Ports](https://github.com/eawag-squid/SQUID/blob/master/img/BT_comports.jpg)
 
-5. Check with a terminal program which of the COM ports is the active one. Start your favorite terminal program and connect to the COM port and set Baudrate to 57600. Make sure under the settings "Terminal" to "Force On" both the Local Echo and Local Line Editing. The Local Line Editing ensures that the typed characters are only sent once you press "Enter". Otherwise, each character is sent immediately and setting the RTC is not possible, that is, it fails all the time. 
+5. Check with a terminal program which of the COM ports is the active one. Start your favorite terminal program and connect to the COM port and set Baudrate to 57600. Make sure under the settings "Terminal" to "Force On" both the Local Echo and Local Line Editing. The Local Line Editing ensures that the typed characters are only sent once you press "Enter". Otherwise, each character is sent immediately and setting the RTC is not possible, that is, it fails all the time. Hint: we discovered that on some keyboards, the "Enter Key" near the numerical pad does not work as "Enter". Only the "Enter Key" next the letters produces the desired effect.
 
 ![Example PuTTY](https://github.com/eawag-squid/SQUID/blob/master/img/putty_configuration.png)
 
